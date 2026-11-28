@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-11-28T06:45+08:00",
- "date": "2026-11-28",
- "label": "11月28日",
- "dayNo": 62,
- "weekday": "周六",
+ "generated": "2026-11-29T06:45+08:00",
+ "date": "2026-11-29",
+ "label": "11月29日",
+ "dayNo": 63,
+ "weekday": "周日",
  "pigment": {
-  "name": "靛蓝",
-  "light": "#364578",
-  "lightInk": "#2E3C6B",
-  "dark": "#8FA0D6"
+  "name": "藕荷",
+  "light": "#7A5272",
+  "lightInk": "#684060",
+  "dark": "#C19ABA"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "考场失意之后，把药物写成一部全书：李时珍",
-   "short": "李时珍",
-   "hook": "发现旧书里有错，就走出去看实物：李时珍的贡献，不只是写得厚，而是不肯把错抄再抄下去。",
+   "title": "一生未嫁，把产房当成自己的家：林巧稚",
+   "short": "林巧稚",
+   "hook": "把照顾做成可以训练、可以检查、可以交接的制度：她的爱心被人记得，真正让更多产妇活下…",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Li_Shizhen_portrait.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lin_Qiaozhi_in_1934.jpg/330px-Lin_Qiaozhi_in_1934.jpg",
     "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Li_Shizhen_portrait.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Lin_Qiaozhi_in_1934.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从柳树皮到一颗小药片：阿司匹林的一百多年",
-   "short": "阿司匹林的一百多年",
-   "hook": "柳树皮变成小药片之后，真正成熟的标志不是「人人都该吃」，而是：知道它该在什么情况下…",
+   "title": "先认识血型，才能把血送到别人身上：输血的一百年",
+   "short": "输血的一百年",
+   "hook": "输血能救命，前提是血型和感染都能被管住：它不是工厂里能无限加速生产的药，而是必须被…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bayer_Aspirin_Tin%2C_12_Tablet_Size_-_DPLA_-_4933a747798959eeb3a858b79c49cb77_%28page_1%29.jpg/330px-Bayer_Aspirin_Tin%2C_12_Tablet_Size_-_DPLA_-_4933a747798959eeb3a858b79c49cb77_%28page_1%29.jpg",
-    "credit": "拜耳公司（Bayer Company, Inc） · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Bayer_Aspirin_Tin,_12_Tablet_Size_-_DPLA_-_4933a747798959eeb3a858b79c49cb77_(page_1).jpg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Karl_Landsteiner_nobel.jpg",
+    "credit": "Bachrach Studios · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "二十六亿美元，买到的是七成五：可口可乐的非洲装瓶商易主",
-   "short": "可口可乐的非洲装瓶商易主",
-   "hook": "二十六亿美元买到的是七成五，不是整个非洲可口可乐体系：控制权与规模已经换手，标的 …",
+   "title": "营收涨了百分之十七，股价却跌了：欧特克的第三季",
+   "short": "欧特克的第三季",
+   "hook": "营收涨了 17%，全年展望也上调了，不等于投资者只看这一组数字：账单增速更慢、剩余…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Johannesburg_Stock_Exchange.jpg/330px-Johannesburg_Stock_Exchange.jpg",
-    "credit": "Andres de Wet · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Johannesburg_Stock_Exchange.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Autodesk_headquarters.jpg/330px-Autodesk_headquarters.jpg",
+    "credit": "Coolcaesar · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Autodesk_headquarters.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "得票最多的政党，为什么还是组不成阁：新西兰正式计票",
-   "short": "新西兰正式计票",
-   "hook": "党票第一，不等于就能组阁。在 MMP 制度里，席次取决于选区和政党两张票；正式结果…",
+   "title": "执政十二年，州长连自己的选区都丢了：维多利亚州选举",
+   "short": "维多利亚州选举",
+   "hook": "执政十二年画上句号，不等于每一个席次都已经数完：联盟党已拿到超过组阁所需的席次，计…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Beehive_and_Parliament_House_-_Wellington_-_New_Zealand_-_DSC00165.jpg/330px-Beehive_and_Parliament_House_-_Wellington_-_New_Zealand_-_DSC00165.jpg",
-    "credit": "Daderot · CC0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Beehive_and_Parliament_House_-_Wellington_-_New_Zealand_-_DSC00165.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg/330px-Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg",
+    "credit": "Dietmar Rabich · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Parliament_House_--_2019_--_1576.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
-   "place": "新西兰阿胡里里河的日出前",
-   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+   "place": "张家界天子山",
+   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
   },
-  "line": "山不催人，水也不赶路，你可以按自己的速度来。",
-  "by": ""
+  "line": "明月松间照，清泉石上流。",
+  "by": "王维《山居秋暝》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-11-28.jpg?v=1795819465",
- "teaser": "得票最多的党，为什么组不成阁？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-11-29.jpg?v=1795905883",
+ "teaser": "执政十二年，总理为何连选区都丢了？",
  "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
