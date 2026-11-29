@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-11-29T06:45+08:00",
- "date": "2026-11-29",
- "label": "11月29日",
- "dayNo": 63,
- "weekday": "周日",
+ "generated": "2026-11-30T06:45+08:00",
+ "date": "2026-11-30",
+ "label": "11月30日",
+ "dayNo": 64,
+ "weekday": "周一",
  "pigment": {
-  "name": "藕荷",
-  "light": "#7A5272",
-  "lightInk": "#684060",
-  "dark": "#C19ABA"
+  "name": "朱砂",
+  "light": "#AE3629",
+  "lightInk": "#972D21",
+  "dark": "#DC796A"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "一生未嫁，把产房当成自己的家：林巧稚",
-   "short": "林巧稚",
-   "hook": "把照顾做成可以训练、可以检查、可以交接的制度：她的爱心被人记得，真正让更多产妇活下…",
+   "title": "在密西西比河上学驾驶，把一条河写成了美国：马克·吐温",
+   "short": "马克·吐温",
+   "hook": "把最熟悉的地方写成可以检验一个社会的镜子：他写的是童年和河流，读到的人却不得不面对…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lin_Qiaozhi_in_1934.jpg/330px-Lin_Qiaozhi_in_1934.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Lin_Qiaozhi_in_1934.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mark_Twain_by_AF_Bradley.jpg/330px-Mark_Twain_by_AF_Bradley.jpg",
+    "credit": "A.F. Bradley · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先认识血型，才能把血送到别人身上：输血的一百年",
-   "short": "输血的一百年",
-   "hook": "输血能救命，前提是血型和感染都能被管住：它不是工厂里能无限加速生产的药，而是必须被…",
+   "title": "先推动矿井里的水，再推动整个时代：蒸汽机的两百年",
+   "short": "蒸汽机的两百年",
+   "hook": "蒸汽时代最要紧的遗产，不是某台还在转动的古董机器，而是一种观念：热可以按人规定的节…",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Karl_Landsteiner_nobel.jpg",
-    "credit": "Bachrach Studios · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg/330px-Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg",
+    "credit": "David Maciulaitis · CC BY 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15243331353).jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收涨了百分之十七，股价却跌了：欧特克的第三季",
-   "short": "欧特克的第三季",
-   "hook": "营收涨了 17%，全年展望也上调了，不等于投资者只看这一组数字：账单增速更慢、剩余…",
+   "title": "拿到了百分之八十七，为何还不算买完：Uber 收购 Delivery Hero",
+   "short": "Uber 收购 Deliv…",
+   "hook": "要约拿到约 87% 的股份，只说明绝大多数股东接受了这个价格；监管还没有放行，交割…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Autodesk_headquarters.jpg/330px-Autodesk_headquarters.jpg",
-    "credit": "Coolcaesar · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Autodesk_headquarters.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Uber_Eats_-_Gran_Via_-_Madrid_01.jpg/330px-Uber_Eats_-_Gran_Via_-_Madrid_01.jpg",
+    "credit": "Javier Perez Montes · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Uber_Eats_-_Gran_Via_-_Madrid_01.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "执政十二年，州长连自己的选区都丢了：维多利亚州选举",
-   "short": "维多利亚州选举",
-   "hook": "执政十二年画上句号，不等于每一个席次都已经数完：联盟党已拿到超过组阁所需的席次，计…",
+   "title": "得票最多的党，席位反而少了四个：西班牙提前大选",
+   "short": "西班牙提前大选",
+   "hook": "得票第一，不等于比上次更强；跨过组阁线，也不等于联合的条件已经谈妥。先看清谁多了席…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg/330px-Melbourne_%28AU%29%2C_Parliament_House_--_2019_--_1576.jpg",
-    "credit": "Dietmar Rabich · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Parliament_House_--_2019_--_1576.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_15.jpg/330px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_15.jpg",
+    "credit": "Luis García (Zaqarbal) · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_15.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "明月松间照，清泉石上流。",
-  "by": "王维《山居秋暝》"
+  "line": "把手机放远一点，听一会儿窗外的声音。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-11-29.jpg?v=1795905883",
- "teaser": "执政十二年，总理为何连选区都丢了？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-11-30.jpg?v=1795992242",
+ "teaser": "得票最多的党，席位为什么少了四个？",
  "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
