@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-11-30T06:45+08:00",
- "date": "2026-11-30",
- "label": "11月30日",
- "dayNo": 64,
- "weekday": "周一",
+ "generated": "2026-12-01T06:36+08:00",
+ "date": "2026-12-01",
+ "label": "12月1日",
+ "dayNo": 65,
+ "weekday": "周二",
  "pigment": {
-  "name": "朱砂",
-  "light": "#AE3629",
-  "lightInk": "#972D21",
-  "dark": "#DC796A"
+  "name": "赭石",
+  "light": "#9E572E",
+  "lightInk": "#854723",
+  "dark": "#D49368"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "在密西西比河上学驾驶，把一条河写成了美国：马克·吐温",
-   "short": "马克·吐温",
-   "hook": "把最熟悉的地方写成可以检验一个社会的镜子：他写的是童年和河流，读到的人却不得不面对…",
+   "title": "让穷孩子自己动手，把教室改矮了一截：玛丽亚·蒙台梭利",
+   "short": "玛丽亚·蒙台梭利",
+   "hook": "先改变环境，再要求孩子「听话」：她把桌子和工具改到儿童够得着的高度，许多纪律问题便…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mark_Twain_by_AF_Bradley.jpg/330px-Mark_Twain_by_AF_Bradley.jpg",
-    "credit": "A.F. Bradley · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Maria_Montessori_%28portrait%29.jpg/330px-Maria_Montessori_%28portrait%29.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Maria_Montessori_(portrait).jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先推动矿井里的水，再推动整个时代：蒸汽机的两百年",
-   "short": "蒸汽机的两百年",
-   "hook": "蒸汽时代最要紧的遗产，不是某台还在转动的古董机器，而是一种观念：热可以按人规定的节…",
+   "title": "从看护到一门学问：幼儿园的两百年",
+   "short": "幼儿园的两百年",
+   "hook": "幼儿园已经证明自己不是可有可无的看管处；下一步要证明的是，它能保护童年，而不是把小…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg/330px-Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg",
-    "credit": "David Maciulaitis · CC BY 2.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine,_Sydney_Powerhouse_Museum,_2014_(15243331353).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Friedrich_Fr%C3%B6bel.jpg/330px-Friedrich_Fr%C3%B6bel.jpg",
+    "credit": "Verlag A. Pichlers Witwe und Sohn · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Friedrich_Fr%C3%B6bel.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "拿到了百分之八十七，为何还不算买完：Uber 收购 Delivery Hero",
-   "short": "Uber 收购 Deliv…",
-   "hook": "要约拿到约 87% 的股份，只说明绝大多数股东接受了这个价格；监管还没有放行，交割…",
+   "title": "营收涨了三成二，下季展望却比本季低：Rubrik 的第三季",
+   "short": "Rubrik 的第三季",
+   "hook": "营收增了三成二、全年指引也上调，并不自动等于下一季会比这一季更高。先看清经常性收入…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Uber_Eats_-_Gran_Via_-_Madrid_01.jpg/330px-Uber_Eats_-_Gran_Via_-_Madrid_01.jpg",
-    "credit": "Javier Perez Montes · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Uber_Eats_-_Gran_Via_-_Madrid_01.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/330px-Wikimedia_Foundation_Servers-8055_35.jpg",
+    "credit": "Victor Grigas · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "得票最多的党，席位反而少了四个：西班牙提前大选",
-   "short": "西班牙提前大选",
-   "hook": "得票第一，不等于比上次更强；跨过组阁线，也不等于联合的条件已经谈妥。先看清谁多了席…",
+   "title": "反对票比赞成票多，他为什么还是首相：瑞典的第三次表决",
+   "short": "瑞典的第三次表决",
+   "hook": "在瑞典，首相不必先拿到一半赞成票；只要明确反对的人不到一半，提名就能通过。接下来要…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_15.jpg/330px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_15.jpg",
-    "credit": "Luis García (Zaqarbal) · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_15.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ulf_Kristersson_in_2023.jpg/330px-Ulf_Kristersson_in_2023.jpg",
+    "credit": "Palácio do Planalto（巴西总统府） · CC BY 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ulf_Kristersson_in_2023.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "把手机放远一点，听一会儿窗外的声音。",
-  "by": ""
+  "line": "采菊东篱下，悠然见南山。",
+  "by": "陶渊明《饮酒·其五》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-11-30.jpg?v=1795992242",
- "teaser": "得票最多的党，席位为什么少了四个？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-01.jpg?v=1796078190",
+ "teaser": "反对票比赞成票多，为何还能当首相？",
  "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
