@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-02T06:42+08:00",
- "date": "2026-12-02",
- "label": "12月2日",
- "dayNo": 66,
- "weekday": "周三",
+ "generated": "2026-12-03T06:43+08:00",
+ "date": "2026-12-03",
+ "label": "12月3日",
+ "dayNo": 67,
+ "weekday": "周四",
  "pigment": {
-  "name": "藤黄",
-  "light": "#C1911F",
-  "lightInk": "#7B5514",
-  "dark": "#E0BA52"
+  "name": "石绿",
+  "light": "#38715E",
+  "lightInk": "#295B4B",
+  "dark": "#6BB398"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "把保密的制碱方法写成书，又另开一条路：侯德榜",
-   "short": "侯德榜",
-   "hook": "真正的突破，有时是先把封锁的知识变成大家都能学的工程，再在自己的条件下另开一条路。",
+   "title": "先算出光纤能走多远，奖却等了四十多年：高锟",
+   "short": "高锟",
+   "hook": "真正要先做对的，往往是把失败归因找准：别人看见的是「玻璃不行」，他看见的是「杂质太…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%E4%BE%AF%E5%BE%B7%E6%A6%9C.jpg/330px-%E4%BE%AF%E5%BE%B7%E6%A6%9C.jpg",
-    "credit": "杨家骆 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:%E4%BE%AF%E5%BE%B7%E6%A6%9C.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Charles_K._Kao_cropped_2.jpg/330px-Charles_K._Kao_cropped_2.jpg",
+    "credit": "David Dobkin · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_K._Kao_cropped_2.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "一块碱，撑起玻璃、肥皂和许多车间：纯碱工业的两百年",
-   "short": "纯碱工业的两百年",
-   "hook": "纯碱工业成功的标志，就是让下游感觉不到它的存在。真正难的，是在需求放缓时仍把它生产…",
+   "title": "一根细如发丝的玻璃，换成了全世界的通话：光纤的六十年",
+   "short": "光纤的六十年",
+   "hook": "把光送得更远的科学问题，大体已经被解决。真正还难的，是把这些细丝安全、公平、可持续…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sodium-carbonate_crystals.jpg/330px-Sodium-carbonate_crystals.jpg",
-    "credit": "Lazar.zenit · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sodium-carbonate_crystals.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Optical_fiber.jpg/330px-Optical_fiber.jpg",
+    "credit": "Stalinets · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Optical_fiber.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收涨了五成二，数据中心还要再翻一倍：Marvell 的第三季",
-   "short": "Marvell 的第三季",
-   "hook": "营收创了纪录，并不等于公司的每一块业务都在同步加速。先分清数据中心这一块有多高、其…",
+   "title": "国际预订涨了约五成，总营收为什么只涨了 5%：携程的第三季",
+   "short": "携程的第三季",
+   "hook": "国际预订高增，不等于总营收会按同样的速度涨。看净利润同比大降时，先把去年投资处置的…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/12-inch_silicon_wafer.jpg/330px-12-inch_silicon_wafer.jpg",
-    "credit": "Peellden · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Terminal_1_Departures%2C_Shanghai_Pudong_International_Airport.jpg/330px-Terminal_1_Departures%2C_Shanghai_Pudong_International_Airport.jpg",
+    "credit": "Wyanhache · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Terminal_1_Departures,_Shanghai_Pudong_International_Airport.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "签了四十八席，为何还差十三席：以色列的组阁倒计时",
-   "short": "以色列的组阁倒计时",
-   "hook": "签下协议只说明四个政党愿意坐到同一张桌子上；能不能在 12 月 6 日前凑够 61…",
+   "title": "议会还没投票，预算怎么就能过：法国的 49.3",
+   "short": "法国的 49.3",
+   "hook": "把 49.3 拿到内阁桌上，只说明政府朝这个方向迈出了第一步；预算能不能在圣诞节前…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Gadi_Eisenkot_%28R_H_3639%29.jpg/330px-Gadi_Eisenkot_%28R_H_3639%29.jpg",
-    "credit": "Ronen Horesh · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_(R_H_3639).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg/330px-Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg",
+    "credit": "DXR · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "一盏灯、一杯茶、一页书，就是很好的一晚。",
-  "by": ""
+  "line": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+  "by": "苏轼《定风波》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-02.jpg?v=1796164948",
- "teaser": "签了四十八席，为何还组不成政府？",
- "teaserPiece": 4,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-03.jpg?v=1796251388",
+ "teaser": "国际预订涨了五成，总营收为何只涨5%？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
