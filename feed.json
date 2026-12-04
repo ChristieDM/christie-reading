@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-04T06:43+08:00",
- "date": "2026-12-04",
- "label": "12月4日",
- "dayNo": 68,
- "weekday": "周五",
+ "generated": "2026-12-05T06:45+08:00",
+ "date": "2026-12-05",
+ "label": "12月5日",
+ "dayNo": 69,
+ "weekday": "周六",
  "pigment": {
-  "name": "花青",
-  "light": "#336384",
-  "lightInk": "#26506D",
-  "dark": "#79AACD"
+  "name": "靛蓝",
+  "light": "#364578",
+  "lightInk": "#2E3C6B",
+  "dark": "#8FA0D6"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "可靠记载并不多，却被记住为「衣被天下」：黄道婆",
-   "short": "黄道婆",
-   "hook": "先分清证据再讲故事：能确定的是技术被带走和教会了别人；不能确定的，就不要写成如见其…",
+   "title": "安魂曲没有写完，他自己也没写完：莫扎特",
+   "short": "莫扎特",
+   "hook": "把才能用到自己能抓住的每一种形式上：他没有等到一个更稳妥的职位才开始写，而是在不稳…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Huangdaopo_Memorial.jpg/330px-Huangdaopo_Memorial.jpg",
-    "credit": "Tigerzeng · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Huangdaopo_Memorial.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/330px-Wolfgang-amadeus-mozart_1.jpg",
+    "credit": "Barbara Krafft · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "一种不是蚕丝的纤维，改写了普通人的衣服：棉纺织的七百年",
-   "short": "棉纺织的七百年",
-   "hook": "一种衣料能走进普通人的日常，靠的往往不是一次发明，而是种植、工具、市场和后来的机器…",
+   "title": "把曲子印成可以买卖的纸：乐谱出版的五百年",
+   "short": "乐谱出版的五百年",
+   "hook": "乐谱要解决的核心问题几乎没变：如何让一份准确的文本到达演奏者手里，并让创造者得到可…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cotton_Plant_flower_in_Bhopal_01.jpg/330px-Cotton_Plant_flower_in_Bhopal_01.jpg",
-    "credit": "Suyash.dwivedi · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Cotton_Plant_flower_in_Bhopal_01.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Harmonice_musices_-_Odhecaton_-_A_-_Au_colophon_-_Impssum_Venetiis_per_octavianum_Petrutium_forosemp%28ro%29nien_-_sem_1504_die_25_maij_-_Marque_de_Petrucci_-_btv1b55007217d_%28028_of_208%29.jpg/330px-thumbnail.jpg",
+    "credit": "奥塔维亚诺·佩特鲁奇印本（公有领域扫描） · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Harmonice_musices_-_Odhecaton_-_A_-_Au_colophon_-_Impssum_Venetiis_per_octavianum_Petrutium_forosemp(ro)nien_-_sem_1504_die_25_maij_-_Marque_de_Petrucci_-_btv1b55007217d_(028_of_208).jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "同店几乎没涨，利润指引却上调了：克罗格的第三季",
-   "short": "克罗格的第三季",
-   "hook": "同店几乎走平、电商和零售媒体高增、存货会计预期变化，说的是三件不同的事。看零售公司…",
+   "title": "营收掉了8%，利润几乎腰斩：Build-A-Bear 的第三季",
+   "short": "Build-A-Bear …",
+   "hook": "营收下滑、利润下滑和全年指引下调，说的是同一份业绩里的三层消息。看零售公司砍指引时…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Kroger_Grocery_Store.jpg/330px-Kroger_Grocery_Store.jpg",
-    "credit": "JBTHEMILKER · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Kroger_Grocery_Store.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Build-A-Bear_Workshop_MOA.jpg/330px-Build-A-Bear_Workshop_MOA.jpg",
+    "credit": "Tyler Vigen · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Build-A-Bear_Workshop_MOA.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "议会一通过，总理为什么就能当总统：埃塞俄比亚的修宪",
-   "short": "埃塞俄比亚的修宪",
-   "hook": "看一场修宪，既要看职务名称怎么改，也要看新元首由谁产生、任期怎么写，以及哪些地区和…",
+   "title": "众院先砍了三十一席，参院还来得及吗：日本的减席法案",
+   "short": "日本的减席法案",
+   "hook": "看一场减席法案，既要看砍的是哪一类席位、总席变成多少，也要看参议院日程里它和哪一份…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ethiopian_Parliament.jpg/330px-Ethiopian_Parliament.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Ethiopian_Parliament.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/National_Diet_Building.jpg/330px-National_Diet_Building.jpg",
+    "credit": "Kakidai · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
-   "place": "新西兰阿胡里里河的日出前",
-   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+   "place": "张家界天子山",
+   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
   },
-  "line": "慢一点也没关系，风会把云吹到该去的地方。",
-  "by": ""
+  "line": "人闲桂花落，夜静春山空。",
+  "by": "王维《鸟鸣涧》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-04.jpg?v=1796337831",
- "teaser": "同店只涨了0.1%，利润指引为何上调？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-05.jpg?v=1796424267",
+ "teaser": "营收跌了8%，利润为何腰斩？",
  "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
