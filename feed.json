@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-05T06:45+08:00",
- "date": "2026-12-05",
- "label": "12月5日",
- "dayNo": 69,
- "weekday": "周六",
+ "generated": "2026-12-06T06:44+08:00",
+ "date": "2026-12-06",
+ "label": "12月6日",
+ "dayNo": 70,
+ "weekday": "周日",
  "pigment": {
-  "name": "靛蓝",
-  "light": "#364578",
-  "lightInk": "#2E3C6B",
-  "dark": "#8FA0D6"
+  "name": "藕荷",
+  "light": "#7A5272",
+  "lightInk": "#684060",
+  "dark": "#C19ABA"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "安魂曲没有写完，他自己也没写完：莫扎特",
-   "short": "莫扎特",
-   "hook": "把才能用到自己能抓住的每一种形式上：他没有等到一个更稳妥的职位才开始写，而是在不稳…",
+   "title": "她量了上千颗星的明暗，给宇宙递出一把尺子：亨丽埃塔·勒维特",
+   "short": "亨丽埃塔·勒维特",
+   "hook": "把重复的测量做完整，有时就是发现本身：她没有先提出一套宇宙理论，而是把数据里的关系…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wolfgang-amadeus-mozart_1.jpg/330px-Wolfgang-amadeus-mozart_1.jpg",
-    "credit": "Barbara Krafft · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Henrietta_Swan_Leavitt.jpg/330px-Henrietta_Swan_Leavitt.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "把曲子印成可以买卖的纸：乐谱出版的五百年",
-   "short": "乐谱出版的五百年",
-   "hook": "乐谱要解决的核心问题几乎没变：如何让一份准确的文本到达演奏者手里，并让创造者得到可…",
+   "title": "先为导弹定位，再为普通人导航：卫星定位的五十年",
+   "short": "卫星定位的五十年",
+   "hook": "定位从军用系统走进日常，靠的不是口号，而是时间被测得足够准，以及民用精度在 200…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Harmonice_musices_-_Odhecaton_-_A_-_Au_colophon_-_Impssum_Venetiis_per_octavianum_Petrutium_forosemp%28ro%29nien_-_sem_1504_die_25_maij_-_Marque_de_Petrucci_-_btv1b55007217d_%28028_of_208%29.jpg/330px-thumbnail.jpg",
-    "credit": "奥塔维亚诺·佩特鲁奇印本（公有领域扫描） · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Harmonice_musices_-_Odhecaton_-_A_-_Au_colophon_-_Impssum_Venetiis_per_octavianum_Petrutium_forosemp(ro)nien_-_sem_1504_die_25_maij_-_Marque_de_Petrucci_-_btv1b55007217d_(028_of_208).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/330px-GPS_Satellite_NASA_art-iif.jpg",
+    "credit": "NASA · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收掉了8%，利润几乎腰斩：Build-A-Bear 的第三季",
-   "short": "Build-A-Bear …",
-   "hook": "营收下滑、利润下滑和全年指引下调，说的是同一份业绩里的三层消息。看零售公司砍指引时…",
+   "title": "净利涨了19%，核心资本充足率却降了：加拿大国民银行的第四季",
+   "short": "加拿大国民银行的第四季",
+   "hook": "看银行「赚得更多」时，同时看资本充足率、收购相关调整项，以及股息是从哪一类利润里出…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Build-A-Bear_Workshop_MOA.jpg/330px-Build-A-Bear_Workshop_MOA.jpg",
-    "credit": "Tyler Vigen · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Build-A-Bear_Workshop_MOA.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Place_Banque_Nationale_-_2025-03-30.jpg/330px-Place_Banque_Nationale_-_2025-03-30.jpg",
+    "credit": "Jeangagnon · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Place_Banque_Nationale_-_2025-03-30.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "众院先砍了三十一席，参院还来得及吗：日本的减席法案",
-   "short": "日本的减席法案",
-   "hook": "看一场减席法案，既要看砍的是哪一类席位、总席变成多少，也要看参议院日程里它和哪一份…",
+   "title": "票已投完，正式结果还要等一天：冈比亚选总统",
+   "short": "冈比亚选总统",
+   "hook": "看一场还没有正式结果的选举，先分清已经可以确认的规则和尚未公布的数字，不要把非官方…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/National_Diet_Building.jpg/330px-National_Diet_Building.jpg",
-    "credit": "Kakidai · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Arch_22_Banjul.jpg/330px-Arch_22_Banjul.jpg",
+    "credit": "Radosław Botev · CC BY 3.0 pl，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Arch_22_Banjul.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "人闲桂花落，夜静春山空。",
-  "by": "王维《鸟鸣涧》"
+  "line": "今天读不完也不要紧，书页会一直等你。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-05.jpg?v=1796424267",
- "teaser": "营收跌了8%，利润为何腰斩？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-06.jpg?v=1796510649",
+ "teaser": "民用卫星导航真正变得好用，是哪一年放开的？",
+ "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
