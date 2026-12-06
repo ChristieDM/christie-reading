@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-06T06:44+08:00",
- "date": "2026-12-06",
- "label": "12月6日",
- "dayNo": 70,
- "weekday": "周日",
+ "generated": "2026-12-07T06:43+08:00",
+ "date": "2026-12-07",
+ "label": "12月7日",
+ "dayNo": 71,
+ "weekday": "周一",
  "pigment": {
-  "name": "藕荷",
-  "light": "#7A5272",
-  "lightInk": "#684060",
-  "dark": "#C19ABA"
+  "name": "朱砂",
+  "light": "#AE3629",
+  "lightInk": "#972D21",
+  "dark": "#DC796A"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "她量了上千颗星的明暗，给宇宙递出一把尺子：亨丽埃塔·勒维特",
-   "short": "亨丽埃塔·勒维特",
-   "hook": "把重复的测量做完整，有时就是发现本身：她没有先提出一套宇宙理论，而是把数据里的关系…",
+   "title": "提出大陆会移动，自己走失在了冰原上：阿尔弗雷德·韦格纳",
+   "short": "阿尔弗雷德·韦格纳",
+   "hook": "把看起来分散的证据放到同一张图上：他未必找对了发动机，却坚持追问大陆为什么会像碎开…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Henrietta_Swan_Leavitt.jpg/330px-Henrietta_Swan_Leavitt.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alfred_Wegener.jpg/330px-Alfred_Wegener.jpg",
     "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Wegener.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先为导弹定位，再为普通人导航：卫星定位的五十年",
-   "short": "卫星定位的五十年",
-   "hook": "定位从军用系统走进日常，靠的不是口号，而是时间被测得足够准，以及民用精度在 200…",
+   "title": "从观风的经验，到算出明天的天气：天气预报的一百五十年",
+   "short": "天气预报的一百五十年",
+   "hook": "天气预报能准起来，是因为测量、通信和计算被连成了系统。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/GPS_Satellite_NASA_art-iif.jpg/330px-GPS_Satellite_NASA_art-iif.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/TIROS%2C_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg/330px-TIROS%2C_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg",
     "credit": "NASA · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:TIROS,_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "净利涨了19%，核心资本充足率却降了：加拿大国民银行的第四季",
-   "short": "加拿大国民银行的第四季",
-   "hook": "看银行「赚得更多」时，同时看资本充足率、收购相关调整项，以及股息是从哪一类利润里出…",
+   "title": "放贷少了七成六，利润从赚变成亏：乐信的第三季",
+   "short": "乐信的第三季",
+   "hook": "看「营收只掉三成三、放贷掉了七成六」，要同时看还在账上的旧贷款、担保与公允价值损失…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Place_Banque_Nationale_-_2025-03-30.jpg/330px-Place_Banque_Nationale_-_2025-03-30.jpg",
-    "credit": "Jeangagnon · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Place_Banque_Nationale_-_2025-03-30.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Shenzhen_Skyline_from_Futian_District5.jpg/330px-Shenzhen_Skyline_from_Futian_District5.jpg",
+    "credit": "Huangdan2060 · CC BY 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline_from_Futian_District5.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "票已投完，正式结果还要等一天：冈比亚选总统",
-   "short": "冈比亚选总统",
-   "hook": "看一场还没有正式结果的选举，先分清已经可以确认的规则和尚未公布的数字，不要把非官方…",
+   "title": "最大党拿了二十五席，还差一席过半：塞浦路斯北部的议会选举",
+   "short": "塞浦路斯北部的议会选举",
+   "hook": "看一场还没有正式最终结果的选举，先分清已经开出的票、尚未开完的箱，以及仍卡在门槛附…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Arch_22_Banjul.jpg/330px-Arch_22_Banjul.jpg",
-    "credit": "Radosław Botev · CC BY 3.0 pl，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Arch_22_Banjul.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/B%C3%BCy%C3%BCk_Han%2C_Nicosia%2C_Cyprus.jpg/330px-B%C3%BCy%C3%BCk_Han%2C_Nicosia%2C_Cyprus.jpg",
+    "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%BCy%C3%BCk_Han,_Nicosia,_Cyprus.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "今天读不完也不要紧，书页会一直等你。",
-  "by": ""
+  "line": "江流天地外，山色有无中。",
+  "by": "王维《汉江临泛》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-06.jpg?v=1796510649",
- "teaser": "民用卫星导航真正变得好用，是哪一年放开的？",
- "teaserPiece": 2,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-07.jpg?v=1796596969",
+ "teaser": "放贷少了七成六，营收为什么只掉三成三？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
