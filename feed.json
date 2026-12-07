@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-07T06:43+08:00",
- "date": "2026-12-07",
- "label": "12月7日",
- "dayNo": 71,
- "weekday": "周一",
+ "generated": "2026-12-08T06:35+08:00",
+ "date": "2026-12-08",
+ "label": "12月8日",
+ "dayNo": 72,
+ "weekday": "周二",
  "pigment": {
-  "name": "朱砂",
-  "light": "#AE3629",
-  "lightInk": "#972D21",
-  "dark": "#DC796A"
+  "name": "赭石",
+  "light": "#9E572E",
+  "lightInk": "#854723",
+  "dark": "#D49368"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "提出大陆会移动，自己走失在了冰原上：阿尔弗雷德·韦格纳",
-   "short": "阿尔弗雷德·韦格纳",
-   "hook": "把看起来分散的证据放到同一张图上：他未必找对了发动机，却坚持追问大陆为什么会像碎开…",
+   "title": "从闺阁走到东洋，最后死在自己的家乡：秋瑾",
+   "short": "秋瑾",
+   "hook": "把自己从既定的身份里改写出来，需要的不只是想法，还有愿意承担后果的行动：秋瑾把诗文…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Alfred_Wegener.jpg/330px-Alfred_Wegener.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Qiu_Jin.jpg/330px-Qiu_Jin.jpg",
     "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Alfred_Wegener.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Qiu_Jin.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从观风的经验，到算出明天的天气：天气预报的一百五十年",
-   "short": "天气预报的一百五十年",
-   "hook": "天气预报能准起来，是因为测量、通信和计算被连成了系统。",
+   "title": "一根细线牵出了最长的商路：丝绸的几千年",
+   "short": "丝绸的几千年",
+   "hook": "丝绸走得远，是因为它轻、贵、耐存；今天它要回答的是，一种慢的材料凭什么留在快的市场…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/TIROS%2C_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg/330px-TIROS%2C_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg",
-    "credit": "NASA · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:TIROS,_America%27s_First_Meteorological_Satellite_-_GPN-2002-000116.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Silkworm_cocoons.jpg/330px-Silkworm_cocoons.jpg",
+    "credit": "Fumikas Sagisavas · CC0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Silkworm_cocoons.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "放贷少了七成六，利润从赚变成亏：乐信的第三季",
-   "short": "乐信的第三季",
-   "hook": "看「营收只掉三成三、放贷掉了七成六」，要同时看还在账上的旧贷款、担保与公允价值损失…",
+   "title": "大多数东西卖 1 到 5 美元，利润却翻了一倍多：Five Below 的第三季",
+   "short": "Five Below 的第…",
+   "hook": "看一家公司利润翻倍，先拆开看：销售涨了多少、成本和费用涨得是不是更慢、有没有一次性…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Shenzhen_Skyline_from_Futian_District5.jpg/330px-Shenzhen_Skyline_from_Futian_District5.jpg",
-    "credit": "Huangdan2060 · CC BY 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Shenzhen_Skyline_from_Futian_District5.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Five_Below_1st_store_Wayne_pa_2025.jpg/330px-Five_Below_1st_store_Wayne_pa_2025.jpg",
+    "credit": "Chsdrummajor07 · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Five_Below_1st_store_Wayne_pa_2025.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "最大党拿了二十五席，还差一席过半：塞浦路斯北部的议会选举",
-   "short": "塞浦路斯北部的议会选举",
-   "hook": "看一场还没有正式最终结果的选举，先分清已经开出的票、尚未开完的箱，以及仍卡在门槛附…",
+   "title": "一年只能提一次：泰国国会对总理阿努廷和 17 名部长的不信任辩论",
+   "short": "泰国国会对总理阿努廷和 1…",
+   "hook": "不信任辩论的票数常常事先就能估出来；值得看的是辩论把哪些指控摆上台面、执政联盟内部…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/B%C3%BCy%C3%BCk_Han%2C_Nicosia%2C_Cyprus.jpg/330px-B%C3%BCy%C3%BCk_Han%2C_Nicosia%2C_Cyprus.jpg",
-    "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:B%C3%BCy%C3%BCk_Han,_Nicosia,_Cyprus.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sappaya-Sapasathan_2019-07-25.jpg/330px-Sappaya-Sapasathan_2019-07-25.jpg",
+    "credit": "Sry85 · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sappaya-Sapasathan_2019-07-25.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
-   "place": "瑞典古尔马斯森林的山毛榉与蕨",
-   "credit": "W.carter · CC0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
+   "place": "沙斯塔山与锡斯基尤湖",
+   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
   },
-  "line": "江流天地外，山色有无中。",
-  "by": "王维《汉江临泛》"
+  "line": "先深呼吸一次，再翻开下一页。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-07.jpg?v=1796596969",
- "teaser": "放贷少了七成六，营收为什么只掉三成三？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-08.jpg?v=1796682920",
+ "teaser": "卖五美元以下的店，利润怎么翻了一倍多？",
  "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
