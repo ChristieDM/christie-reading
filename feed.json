@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-08T06:35+08:00",
- "date": "2026-12-08",
- "label": "12月8日",
- "dayNo": 72,
- "weekday": "周二",
+ "generated": "2026-12-09T06:42+08:00",
+ "date": "2026-12-09",
+ "label": "12月9日",
+ "dayNo": 73,
+ "weekday": "周三",
  "pigment": {
-  "name": "赭石",
-  "light": "#9E572E",
-  "lightInk": "#854723",
-  "dark": "#D49368"
+  "name": "藤黄",
+  "light": "#C1911F",
+  "lightInk": "#7B5514",
+  "dark": "#E0BA52"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "从闺阁走到东洋，最后死在自己的家乡：秋瑾",
-   "short": "秋瑾",
-   "hook": "把自己从既定的身份里改写出来，需要的不只是想法，还有愿意承担后果的行动：秋瑾把诗文…",
+   "title": "听不见之后，他把曲子写得更往里走：贝多芬",
+   "short": "贝多芬",
+   "hook": "当最依赖的感官正在失去，仍把工作转移到还能做的那一部分：他不能再像从前一样演奏和交…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Qiu_Jin.jpg/330px-Qiu_Jin.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Qiu_Jin.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/330px-Beethoven.jpg",
+    "credit": "Joseph Karl Stieler · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "一根细线牵出了最长的商路：丝绸的几千年",
-   "short": "丝绸的几千年",
-   "hook": "丝绸走得远，是因为它轻、贵、耐存；今天它要回答的是，一种慢的材料凭什么留在快的市场…",
+   "title": "先保护书商，再保护作者：版权的三百年",
+   "short": "版权的三百年",
+   "hook": "一项保护越是被当成理所当然，越值得问一句：它当初是为了让谁能活下去，又承诺在多久之…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Silkworm_cocoons.jpg/330px-Silkworm_cocoons.jpg",
-    "credit": "Fumikas Sagisavas · CC0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Silkworm_cocoons.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Statute_of_anne.jpg/330px-Statute_of_anne.jpg",
+    "credit": "British Government · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Statute_of_anne.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "大多数东西卖 1 到 5 美元，利润却翻了一倍多：Five Below 的第三季",
-   "short": "Five Below 的第…",
-   "hook": "看一家公司利润翻倍，先拆开看：销售涨了多少、成本和费用涨得是不是更慢、有没有一次性…",
+   "title": "营收涨了约一成六，账面利润却少了约六成四：新思科技的第四季",
+   "short": "新思科技的第四季",
+   "hook": "一家公司同时报两个利润数字时，先找对账表：看被加回的是一次性的项目，还是每年都会重…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Five_Below_1st_store_Wayne_pa_2025.jpg/330px-Five_Below_1st_store_Wayne_pa_2025.jpg",
-    "credit": "Chsdrummajor07 · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Five_Below_1st_store_Wayne_pa_2025.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/675_Almanor_Avenue.jpg/330px-675_Almanor_Avenue.jpg",
+    "credit": "Coolcaesar · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:675_Almanor_Avenue.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "一年只能提一次：泰国国会对总理阿努廷和 17 名部长的不信任辩论",
-   "short": "泰国国会对总理阿努廷和 1…",
-   "hook": "不信任辩论的票数常常事先就能估出来；值得看的是辩论把哪些指控摆上台面、执政联盟内部…",
+   "title": "先花三十亿英镑，再决定怎么修：英国议会大楼的修缮表决",
+   "short": "英国议会大楼的修缮表决",
+   "hook": "大型公共工程的表决，常常不是选「修还是不修」，而是选「先把哪一步锁定」；看清这一步…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Sappaya-Sapasathan_2019-07-25.jpg/330px-Sappaya-Sapasathan_2019-07-25.jpg",
-    "credit": "Sry85 · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sappaya-Sapasathan_2019-07-25.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg/330px-Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg",
+    "credit": "Captain Galaxy · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "先深呼吸一次，再翻开下一页。",
-  "by": ""
+  "line": "行到水穷处，坐看云起时。",
+  "by": "王维《终南别业》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-08.jpg?v=1796682920",
- "teaser": "卖五美元以下的店，利润怎么翻了一倍多？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-09.jpg?v=1796769727",
+ "teaser": "英国议会大楼的修缮，最长可能要修多少年？",
+ "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
