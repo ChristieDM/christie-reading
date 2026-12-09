@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-09T06:42+08:00",
- "date": "2026-12-09",
- "label": "12月9日",
- "dayNo": 73,
- "weekday": "周三",
+ "generated": "2026-12-10T06:40+08:00",
+ "date": "2026-12-10",
+ "label": "12月10日",
+ "dayNo": 74,
+ "weekday": "周四",
  "pigment": {
-  "name": "藤黄",
-  "light": "#C1911F",
-  "lightInk": "#7B5514",
-  "dark": "#E0BA52"
+  "name": "石绿",
+  "light": "#38715E",
+  "lightInk": "#295B4B",
+  "dark": "#6BB398"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "听不见之后，他把曲子写得更往里走：贝多芬",
-   "short": "贝多芬",
-   "hook": "当最依赖的感官正在失去，仍把工作转移到还能做的那一部分：他不能再像从前一样演奏和交…",
+   "title": "近一千八百首诗，大多数在抽屉里等到她死后：艾米莉·狄金森",
+   "short": "艾米莉·狄金森",
+   "hook": "不必先得到一个舞台，也可以把工作做到极精确：她几乎不发表，却没有停止把句子打磨到自…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beethoven.jpg/330px-Beethoven.jpg",
-    "credit": "Joseph Karl Stieler · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Emily_Dickinson_daguerreotype_%28Restored%29.jpg/330px-Emily_Dickinson_daguerreotype_%28Restored%29.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Emily_Dickinson_daguerreotype_(Restored).jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先保护书商，再保护作者：版权的三百年",
-   "short": "版权的三百年",
-   "hook": "一项保护越是被当成理所当然，越值得问一句：它当初是为了让谁能活下去，又承诺在多久之…",
+   "title": "把书借给不特定的人：公共图书馆的一百七十年",
+   "short": "公共图书馆的一百七十年",
+   "hook": "王室、寺院、学院和私人都可以拥有很多书。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Statute_of_anne.jpg/330px-Statute_of_anne.jpg",
-    "credit": "British Government · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Statute_of_anne.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Boston_Public_Library_exterior.jpg/330px-Boston_Public_Library_exterior.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_Public_Library_exterior.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收涨了约一成六，账面利润却少了约六成四：新思科技的第四季",
-   "short": "新思科技的第四季",
-   "hook": "一家公司同时报两个利润数字时，先找对账表：看被加回的是一次性的项目，还是每年都会重…",
+   "title": "同一天，一家涨了两成八，一家跌了两成四：Chewy 和 Petco",
+   "short": "Chewy 和 Petco",
+   "hook": "同一天的两根股价，先分开看三件事：销售是不是自己长出来的、全年说法有没有改、现金和…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/675_Almanor_Avenue.jpg/330px-675_Almanor_Avenue.jpg",
-    "credit": "Coolcaesar · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:675_Almanor_Avenue.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Petco_store_2023.jpg/330px-Petco_store_2023.jpg",
+    "credit": "Vincent Le Ho · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Petco_store_2023.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "先花三十亿英镑，再决定怎么修：英国议会大楼的修缮表决",
-   "short": "英国议会大楼的修缮表决",
-   "hook": "大型公共工程的表决，常常不是选「修还是不修」，而是选「先把哪一步锁定」；看清这一步…",
+   "title": "本党只有三十九席，第二轮却拿到了四十四票：德国选择党的首位州长",
+   "short": "德国选择党的首位州长",
+   "hook": "无记名投票选出的州长，和议会里能不能凑够多数通过法案，是两件事；看席位，也要看投票…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg/330px-Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg",
-    "credit": "Captain Galaxy · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_and_The_Elizabeth_Tower_under_renovation_-_August_2021.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Landtag_Sachsen-Anhalt_in_Magdeburg.jpg/330px-Landtag_Sachsen-Anhalt_in_Magdeburg.jpg",
+    "credit": "FalkoMD · CC BY-SA 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Landtag_Sachsen-Anhalt_in_Magdeburg.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
-   "place": "英格兰约克郡斯韦尔代尔",
-   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
+   "place": "新西兰阿胡里里河的日出前",
+   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
   },
-  "line": "行到水穷处，坐看云起时。",
-  "by": "王维《终南别业》"
+  "line": "山不催人，水也不赶路，你可以按自己的速度来。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-09.jpg?v=1796769727",
- "teaser": "英国议会大楼的修缮，最长可能要修多少年？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-10.jpg?v=1796856004",
+ "teaser": "本党只有三十九席，第二轮怎么拿到四十四票？",
  "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
