@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-11T06:35+08:00",
- "date": "2026-12-11",
- "label": "12月11日",
- "dayNo": 75,
- "weekday": "周五",
+ "generated": "2026-12-12T06:44+08:00",
+ "date": "2026-12-12",
+ "label": "12月12日",
+ "dayNo": 76,
+ "weekday": "周六",
  "pigment": {
-  "name": "花青",
-  "light": "#336384",
-  "lightInk": "#26506D",
-  "dark": "#79AACD"
+  "name": "靛蓝",
+  "light": "#364578",
+  "lightInk": "#2E3C6B",
+  "dark": "#8FA0D6"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "当众宣布找到结核菌，却把一种「药」说得太早：罗伯特·科赫",
-   "short": "罗伯特·科赫",
-   "hook": "把一项发现当众说出去之前，先问它能不能在别人的重复里站住：科赫在病原鉴定上极为谨慎…",
+   "title": "几乎没离开哥尼斯堡，却把理性的界限画了出来：伊曼努尔·康德",
+   "short": "伊曼努尔·康德",
+   "hook": "先问自己的能力止于何处，再去下判断：康德把界限本身写成了工作，而不是把结论说得越大…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Portrait_of_Robert_Koch_from_a_photograph._Wellcome_M0014855.jpg/330px-Portrait_of_Robert_Koch_from_a_photograph._Wellcome_M0014855.jpg",
-    "credit": "佚名 · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Robert_Koch_from_a_photograph._Wellcome_M0014855.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Immanuel_Kant_by_Johann_Christoph_Frisch.jpg/330px-Immanuel_Kant_by_Johann_Christoph_Frisch.jpg",
+    "credit": "Johann Christoph Frisch · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_by_Johann_Christoph_Frisch.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "让干净的水走进每户人家：城市供水的一百五十年",
-   "short": "城市供水的一百五十年",
-   "hook": "人可以打井、开渠、从河里提水。",
+   "title": "把一个词写成可以查阅的条目：词典的三百年",
+   "short": "词典的三百年",
+   "hook": "古代很早就有字书和辞书：把难字、古义或专门用语集中解释。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/YangshupuWaterworks4.jpg/330px-YangshupuWaterworks4.jpg",
-    "credit": "Poiuytre · CC0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:YangshupuWaterworks4.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/OED2_volumes.jpg/330px-OED2_volumes.jpg",
+    "credit": "Dan (mrpolyonymous on Flickr) · CC BY 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "净利润涨了约两成六，每股却有七角三来自一次性收益：好市多的第一季",
-   "short": "好市多的第一季",
-   "hook": "看到「利润大涨」，先问一句：里面有多少是这个季度才有、下个季度不一定再来的？",
+   "title": "合同写着最高四百五十亿美元，工地却先停了：Nscale 的西弗吉尼亚数据中心",
+   "short": "Nscale 的西弗吉尼亚…",
+   "hook": "看到一笔巨大的 AI 合同时，可以多问一句：建这些算力的钱，是已经到位，还是还在等…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Costco_Exterior.jpg/330px-Costco_Exterior.jpg",
-    "credit": "Ambrosia LaFluer · CC BY 2.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Costco_Exterior.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/330px-BalticServers_data_center.jpg",
+    "credit": "BalticServers.com · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "五十八票赞成，为什么还是少数政府：艾森科特接替内塔尼亚胡",
-   "short": "艾森科特接替内塔尼亚胡",
-   "hook": "信任投票通过，说明赞成多于反对；它不等于政府在 120 席里拥有过半席位。",
+   "title": "八十五比十四推进之后：美国国会在停摆期限前的一场拨款拉锯",
+   "short": "美国国会在停摆期限前的一场…",
+   "hook": "本文主要依据 BBC、NBC News、ABC News、路透社和 USA Tod…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Knesset_front_side_-_2022.jpg/330px-Knesset_front_side_-_2022.jpg",
-    "credit": "Clema12 · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Knesset_front_side_-_2022.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/330px-US_Capitol_west_side.JPG",
+    "credit": "Martin Falbisoner · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "明月松间照，清泉石上流。",
-  "by": "王维《山居秋暝》"
+  "line": "把手机放远一点，听一会儿窗外的声音。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-11.jpg?v=1796942155",
- "teaser": "五十八票赞成，为什么还算少数政府？",
- "teaserPiece": 4,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-12.jpg?v=1797029087",
+ "teaser": "合同写着最高四百五十亿美元，工地为何停了？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
