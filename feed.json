@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-12T06:44+08:00",
- "date": "2026-12-12",
- "label": "12月12日",
- "dayNo": 76,
- "weekday": "周六",
+ "generated": "2026-12-13T06:38+08:00",
+ "date": "2026-12-13",
+ "label": "12月13日",
+ "dayNo": 77,
+ "weekday": "周日",
  "pigment": {
-  "name": "靛蓝",
-  "light": "#364578",
-  "lightInk": "#2E3C6B",
-  "dark": "#8FA0D6"
+  "name": "藕荷",
+  "light": "#7A5272",
+  "lightInk": "#684060",
+  "dark": "#C19ABA"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "几乎没离开哥尼斯堡，却把理性的界限画了出来：伊曼努尔·康德",
-   "short": "伊曼努尔·康德",
-   "hook": "先问自己的能力止于何处，再去下判断：康德把界限本身写成了工作，而不是把结论说得越大…",
+   "title": "霉菌落到培养皿上，一种药却等了十多年：亚历山大·弗莱明",
+   "short": "亚历山大·弗莱明",
+   "hook": "看见现象只是第一步：弗莱明抓住了被污染的培养皿，但一种药要走到病人身上，还需要别人…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Immanuel_Kant_by_Johann_Christoph_Frisch.jpg/330px-Immanuel_Kant_by_Johann_Christoph_Frisch.jpg",
-    "credit": "Johann Christoph Frisch · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_by_Johann_Christoph_Frisch.jpg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alexander_Fleming_1945.jpg",
+    "credit": "Nobel Foundation · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_1945.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "把一个词写成可以查阅的条目：词典的三百年",
-   "short": "词典的三百年",
-   "hook": "古代很早就有字书和辞书：把难字、古义或专门用语集中解释。",
+   "title": "先打败细菌，再学会与耐药共处：抗生素的一百年",
+   "short": "抗生素的一百年",
+   "hook": "消毒、防腐和疫苗，是为了杀灭体外微生物，或让身体提前学会识别病原。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/OED2_volumes.jpg/330px-OED2_volumes.jpg",
-    "credit": "Dan (mrpolyonymous on Flickr) · CC BY 2.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:OED2_volumes.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/A_Penicillin_Factory%2C_Girls_filling_bottles_%281945%29_%28Art.IWM_ART_LD_5020%29.jpg/330px-A_Penicillin_Factory%2C_Girls_filling_bottles_%281945%29_%28Art.IWM_ART_LD_5020%29.jpg",
+    "credit": "Rupert Shephard · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:A_Penicillin_Factory,_Girls_filling_bottles_(1945)_(Art.IWM_ART_LD_5020).jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "合同写着最高四百五十亿美元，工地却先停了：Nscale 的西弗吉尼亚数据中心",
-   "short": "Nscale 的西弗吉尼亚…",
-   "hook": "看到一笔巨大的 AI 合同时，可以多问一句：建这些算力的钱，是已经到位，还是还在等…",
+   "title": "卖掉的工厂又收回来，车却还没着落：斯特兰蒂斯的布兰普顿工厂",
+   "short": "斯特兰蒂斯的布兰普顿工厂",
+   "hook": "看到一笔「保住工厂」的公共资金时，可以分清两件事：钱保住的是工厂不被卖掉，还是已经…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/BalticServers_data_center.jpg/330px-BalticServers_data_center.jpg",
-    "credit": "BalticServers.com · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg/330px-001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg",
+    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "八十五比十四推进之后：美国国会在停摆期限前的一场拨款拉锯",
-   "short": "美国国会在停摆期限前的一场…",
-   "hook": "本文主要依据 BBC、NBC News、ABC News、路透社和 USA Tod…",
+   "title": "二十九席不用投票就赢了：砂拉越州选举里的七十七席",
+   "short": "砂拉越州选举里的七十七席",
+   "hook": "12 月 12 日，马来西亚砂拉越州举行第十三届州选举。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/330px-US_Capitol_west_side.JPG",
-    "credit": "Martin Falbisoner · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg/330px-Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg",
+    "credit": "CEphoto, Uwe Aranas · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "把手机放远一点，听一会儿窗外的声音。",
-  "by": ""
+  "line": "采菊东篱下，悠然见南山。",
+  "by": "陶渊明《饮酒·其五》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-12.jpg?v=1797029087",
- "teaser": "合同写着最高四百五十亿美元，工地为何停了？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-13.jpg?v=1797115106",
+ "teaser": "二十九个席位，为什么还没投票就定了？",
+ "teaserPiece": 4,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
