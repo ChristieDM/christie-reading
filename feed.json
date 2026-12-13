@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-13T06:38+08:00",
- "date": "2026-12-13",
- "label": "12月13日",
- "dayNo": 77,
- "weekday": "周日",
+ "generated": "2026-12-14T06:38+08:00",
+ "date": "2026-12-14",
+ "label": "12月14日",
+ "dayNo": 78,
+ "weekday": "周一",
  "pigment": {
-  "name": "藕荷",
-  "light": "#7A5272",
-  "lightInk": "#684060",
-  "dark": "#C19ABA"
+  "name": "朱砂",
+  "light": "#AE3629",
+  "lightInk": "#972D21",
+  "dark": "#DC796A"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "霉菌落到培养皿上，一种药却等了十多年：亚历山大·弗莱明",
-   "short": "亚历山大·弗莱明",
-   "hook": "看见现象只是第一步：弗莱明抓住了被污染的培养皿，但一种药要走到病人身上，还需要别人…",
+   "title": "考到四十多岁才中进士，却把西方几何译成了中文：徐光启",
+   "short": "徐光启",
+   "hook": "遇到新知识，先把它弄懂、译清楚，再拿去试验和比较：徐光启的「先须翻译」「会通」，以…",
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alexander_Fleming_1945.jpg",
-    "credit": "Nobel Foundation · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Fleming_1945.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E5%BE%90%E5%85%89%E5%95%9F.jpg/330px-%E5%BE%90%E5%85%89%E5%95%9F.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E5%85%89%E5%95%9F.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先打败细菌，再学会与耐药共处：抗生素的一百年",
-   "short": "抗生素的一百年",
-   "hook": "消毒、防腐和疫苗，是为了杀灭体外微生物，或让身体提前学会识别病原。",
+   "title": "从一页纸到一年一亿四千万吨：造纸的两千年",
+   "short": "造纸的两千年",
+   "hook": "纸出现以前，中国的文字多写在甲骨、青铜器、石头、竹简木牍和丝织的帛上。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/A_Penicillin_Factory%2C_Girls_filling_bottles_%281945%29_%28Art.IWM_ART_LD_5020%29.jpg/330px-A_Penicillin_Factory%2C_Girls_filling_bottles_%281945%29_%28Art.IWM_ART_LD_5020%29.jpg",
-    "credit": "Rupert Shephard · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:A_Penicillin_Factory,_Girls_filling_bottles_(1945)_(Art.IWM_ART_LD_5020).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Paper_mill_wood-chip_stockpile.jpg/330px-Paper_mill_wood-chip_stockpile.jpg",
+    "credit": "Quintin Soloviev · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Paper_mill_wood-chip_stockpile.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "卖掉的工厂又收回来，车却还没着落：斯特兰蒂斯的布兰普顿工厂",
-   "short": "斯特兰蒂斯的布兰普顿工厂",
-   "hook": "看到一笔「保住工厂」的公共资金时，可以分清两件事：钱保住的是工厂不被卖掉，还是已经…",
+   "title": "营收还在降，股价一天涨了五成多：Stitch Fix 的第一季",
+   "short": "Stitch Fix 的第…",
+   "hook": "美国时间 12 月 10 日收盘后，线上个人造型服务公司 Stitch Fix 公…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg/330px-001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg",
-    "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg/330px-San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg",
+    "credit": "King of Hearts · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "二十九席不用投票就赢了：砂拉越州选举里的七十七席",
-   "short": "砂拉越州选举里的七十七席",
-   "hook": "12 月 12 日，马来西亚砂拉越州举行第十三届州选举。",
+   "title": "创始成员没有收到邀请：迈阿密 G20 峰会与缺席的南非",
+   "short": "迈阿密 G20 峰会与缺席…",
+   "hook": "12 月 14 日至 15 日，二十国集团（G20）领导人峰会在美国佛罗里达州迈阿…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg/330px-Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg",
-    "credit": "CEphoto, Uwe Aranas · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Kuching_Sarawak_Dewan-Undangan-Negeri-Sarawak-01.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2025_G20_Johannesburg_summit_Family_Photo.jpg/330px-2025_G20_Johannesburg_summit_Family_Photo.jpg",
+    "credit": "Dati Bendo / European Communities, 2025 / EC - Audiovisual Service · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_G20_Johannesburg_summit_Family_Photo.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
-   "place": "瑞典古尔马斯森林的山毛榉与蕨",
-   "credit": "W.carter · CC0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
+   "place": "沙斯塔山与锡斯基尤湖",
+   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
   },
-  "line": "采菊东篱下，悠然见南山。",
-  "by": "陶渊明《饮酒·其五》"
+  "line": "一盏灯、一杯茶、一页书，就是很好的一晚。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-13.jpg?v=1797115106",
- "teaser": "二十九个席位，为什么还没投票就定了？",
- "teaserPiece": 4,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-14.jpg?v=1797201523",
+ "teaser": "营收还在下降，股价为何一天涨了五成多？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
