@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-14T06:38+08:00",
- "date": "2026-12-14",
- "label": "12月14日",
- "dayNo": 78,
- "weekday": "周一",
+ "generated": "2026-12-15T06:32+08:00",
+ "date": "2026-12-15",
+ "label": "12月15日",
+ "dayNo": 79,
+ "weekday": "周二",
  "pigment": {
-  "name": "朱砂",
-  "light": "#AE3629",
-  "lightInk": "#972D21",
-  "dark": "#DC796A"
+  "name": "赭石",
+  "light": "#9E572E",
+  "lightInk": "#854723",
+  "dark": "#D49368"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "考到四十多岁才中进士，却把西方几何译成了中文：徐光启",
-   "short": "徐光启",
-   "hook": "遇到新知识，先把它弄懂、译清楚，再拿去试验和比较：徐光启的「先须翻译」「会通」，以…",
+   "title": "当过官、出过使、打过仗，晚年写成一部笔记：沈括",
+   "short": "沈括",
+   "hook": "把亲眼看到、亲手测到的事情认真记下来：沈括的许多发现，靠的正是长期观测和随手记录，…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%E5%BE%90%E5%85%89%E5%95%9F.jpg/330px-%E5%BE%90%E5%85%89%E5%95%9F.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Portrait_of_Shen_Cunzhong.jpg/330px-Portrait_of_Shen_Cunzhong.jpg",
     "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E5%85%89%E5%95%9F.jpg"
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Shen_Cunzhong.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从一页纸到一年一亿四千万吨：造纸的两千年",
-   "short": "造纸的两千年",
-   "hook": "纸出现以前，中国的文字多写在甲骨、青铜器、石头、竹简木牍和丝织的帛上。",
+   "title": "从用脚蹬地的「跑步机」，到一年一亿一千万辆：自行车的两百年",
+   "short": "自行车的两百年",
+   "hook": "1817 年，德国的德莱斯男爵在曼海姆向公众展示了一种两轮车，1818 年又在巴黎…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Paper_mill_wood-chip_stockpile.jpg/330px-Paper_mill_wood-chip_stockpile.jpg",
-    "credit": "Quintin Soloviev · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Paper_mill_wood-chip_stockpile.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/China-1978_Bicycle_transport_Paul_Burns.jpg/330px-China-1978_Bicycle_transport_Paul_Burns.jpg",
+    "credit": "Paul Burns · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:China-1978_Bicycle_transport_Paul_Burns.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收还在降，股价一天涨了五成多：Stitch Fix 的第一季",
-   "short": "Stitch Fix 的第…",
-   "hook": "美国时间 12 月 10 日收盘后，线上个人造型服务公司 Stitch Fix 公…",
+   "title": "营收涨了三成八，自由现金流却是负二百四十四亿美元：甲骨文的第二季",
+   "short": "甲骨文的第二季",
+   "hook": "美国时间 12 月 14 日收盘后，数据库和云计算公司甲骨文（Oracle）公布了…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg/330px-San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg",
-    "credit": "King of Hearts · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:San_Francisco_from_Twin_Peaks_September_2013_panorama_5_edit.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/330px-Oracle_Campus_in_Austin_2018.jpg",
+    "credit": "DronePhotographer · CC0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "创始成员没有收到邀请：迈阿密 G20 峰会与缺席的南非",
-   "short": "迈阿密 G20 峰会与缺席…",
-   "hook": "12 月 14 日至 15 日，二十国集团（G20）领导人峰会在美国佛罗里达州迈阿…",
+   "title": "不受理，不等于全国定论：美国最高法院与教室里的「十诫」",
+   "short": "美国最高法院与教室里的「十…",
+   "hook": "美国时间 12 月 14 日，美国最高法院拒绝审理针对得克萨斯州和路易斯安那州法律…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/2025_G20_Johannesburg_summit_Family_Photo.jpg/330px-2025_G20_Johannesburg_summit_Family_Photo.jpg",
-    "credit": "Dati Bendo / European Communities, 2025 / EC - Audiovisual Service · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:2025_G20_Johannesburg_summit_Family_Photo.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/330px-Exterior_of_Supreme_Court_Building_20240601.jpg",
+    "credit": "颐园居 · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "一盏灯、一杯茶、一页书，就是很好的一晚。",
-  "by": ""
+  "line": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+  "by": "苏轼《定风波》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-14.jpg?v=1797201523",
- "teaser": "营收还在下降，股价为何一天涨了五成多？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-15.jpg?v=1797287530",
+ "teaser": "营收涨了三成八，自由现金流为何是负的？",
  "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
