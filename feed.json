@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-15T06:32+08:00",
- "date": "2026-12-15",
- "label": "12月15日",
- "dayNo": 79,
- "weekday": "周二",
+ "generated": "2026-12-16T06:33+08:00",
+ "date": "2026-12-16",
+ "label": "12月16日",
+ "dayNo": 80,
+ "weekday": "周三",
  "pigment": {
-  "name": "赭石",
-  "light": "#9E572E",
-  "lightInk": "#854723",
-  "dark": "#D49368"
+  "name": "藤黄",
+  "light": "#C1911F",
+  "lightInk": "#7B5514",
+  "dark": "#E0BA52"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "当过官、出过使、打过仗，晚年写成一部笔记：沈括",
-   "short": "沈括",
-   "hook": "把亲眼看到、亲手测到的事情认真记下来：沈括的许多发现，靠的正是长期观测和随手记录，…",
+   "title": "廷杖之后被贬到龙场，他把「知」和「行」说成一件事：王阳明",
+   "short": "王阳明",
+   "hook": "先问自己是不是只「知道」而没有去做：王阳明把知和行写成一件事，是为了防止学问停在口…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Portrait_of_Shen_Cunzhong.jpg/330px-Portrait_of_Shen_Cunzhong.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Shen_Cunzhong.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E7%8E%8B%E5%AE%88%E4%BB%81.jpg/330px-%E7%8E%8B%E5%AE%88%E4%BB%81.jpg",
+    "credit": "Shen Junhui (沈俊繪) · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%AE%88%E4%BB%81.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从用脚蹬地的「跑步机」，到一年一亿一千万辆：自行车的两百年",
-   "short": "自行车的两百年",
-   "hook": "1817 年，德国的德莱斯男爵在曼海姆向公众展示了一种两轮车，1818 年又在巴黎…",
+   "title": "先给宫廷烧造，再摆上日常的桌：瓷器的一千年",
+   "short": "瓷器的一千年",
+   "hook": "陶和瓷都要经过成型和烧成，但瓷器通常使用含高岭土等成分的坯体，在更高温度下烧出，胎…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/China-1978_Bicycle_transport_Paul_Burns.jpg/330px-China-1978_Bicycle_transport_Paul_Burns.jpg",
-    "credit": "Paul Burns · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:China-1978_Bicycle_transport_Paul_Burns.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark%2C_Ming_Dynasty.jpg/330px-20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark%2C_Ming_Dynasty.jpg",
+    "credit": "Windmemories · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark,_Ming_Dynasty.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收涨了三成八，自由现金流却是负二百四十四亿美元：甲骨文的第二季",
-   "short": "甲骨文的第二季",
-   "hook": "美国时间 12 月 14 日收盘后，数据库和云计算公司甲骨文（Oracle）公布了…",
+   "title": "新药涨了约两成，明年营收却要往下走：辉瑞的 2027 年指引",
+   "short": "辉瑞的 2027 年指引",
+   "hook": "美国时间 12 月 15 日，辉瑞（Pfizer）发布 2027 年全年业绩指引：…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/330px-Oracle_Campus_in_Austin_2018.jpg",
-    "credit": "DronePhotographer · CC0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Oracle_Campus_in_Austin_2018.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pfizer_World_Headquarters_Entrance.jpg/330px-Pfizer_World_Headquarters_Entrance.jpg",
+    "credit": "Coolcaesar · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Pfizer_World_Headquarters_Entrance.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "不受理，不等于全国定论：美国最高法院与教室里的「十诫」",
-   "short": "美国最高法院与教室里的「十…",
-   "hook": "美国时间 12 月 14 日，美国最高法院拒绝审理针对得克萨斯州和路易斯安那州法律…",
+   "title": "一天各放五百人，停火却只约了节日几天：俄乌开战以来最大规模的换俘",
+   "short": "俄乌开战以来最大规模的换俘",
+   "hook": "据 BBC、CNN、CBS 和《卫报》12 月 15 日的报道，俄罗斯和乌克兰当天…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/330px-Exterior_of_Supreme_Court_Building_20240601.jpg",
-    "credit": "颐园居 · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Supreme_Court_Building_20240601.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg/330px-Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg",
+    "credit": "President Of Ukraine · CC0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
-   "place": "英格兰约克郡斯韦尔代尔",
-   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
+   "place": "新西兰阿胡里里河的日出前",
+   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
   },
-  "line": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
-  "by": "苏轼《定风波》"
+  "line": "慢一点也没关系，风会把云吹到该去的地方。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-15.jpg?v=1797287530",
- "teaser": "营收涨了三成八，自由现金流为何是负的？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-16.jpg?v=1797373985",
+ "teaser": "被贬到贵州驿站之后，他究竟悟到了什么？",
+ "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
