@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-16T06:33+08:00",
- "date": "2026-12-16",
- "label": "12月16日",
- "dayNo": 80,
- "weekday": "周三",
+ "generated": "2026-12-17T06:38+08:00",
+ "date": "2026-12-17",
+ "label": "12月17日",
+ "dayNo": 81,
+ "weekday": "周四",
  "pigment": {
-  "name": "藤黄",
-  "light": "#C1911F",
-  "lightInk": "#7B5514",
-  "dark": "#E0BA52"
+  "name": "石绿",
+  "light": "#38715E",
+  "lightInk": "#295B4B",
+  "dark": "#6BB398"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "廷杖之后被贬到龙场，他把「知」和「行」说成一件事：王阳明",
-   "short": "王阳明",
-   "hook": "先问自己是不是只「知道」而没有去做：王阳明把知和行写成一件事，是为了防止学问停在口…",
+   "title": "造出地动仪的太史令，身后多被当作文学家来读：张衡",
+   "short": "张衡",
+   "hook": "今天值得学的，是张衡把观察和记录连在一起：仪器测到了震动，史官随后记录地震从哪个方…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%E7%8E%8B%E5%AE%88%E4%BB%81.jpg/330px-%E7%8E%8B%E5%AE%88%E4%BB%81.jpg",
-    "credit": "Shen Junhui (沈俊繪) · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%AE%88%E4%BB%81.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/EastHanSeismograph.JPG/330px-EastHanSeismograph.JPG",
+    "credit": "Kowloonese · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:EastHanSeismograph.JPG"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先给宫廷烧造，再摆上日常的桌：瓷器的一千年",
-   "short": "瓷器的一千年",
-   "hook": "陶和瓷都要经过成型和烧成，但瓷器通常使用含高岭土等成分的坯体，在更高温度下烧出，胎…",
+   "title": "从一间暗室到人人手里的镜头：照相机的一百九十年",
+   "short": "照相机的一百九十年",
+   "hook": "照相机的历史比摄影更早：暗箱（camera obscura，拉丁语意为「暗室」）能…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark%2C_Ming_Dynasty.jpg/330px-20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark%2C_Ming_Dynasty.jpg",
-    "credit": "Windmemories · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:20241025_Blue_and_White_Porcelain_Plate_with_Interlocking_Lotus_Design_and_Yongle_Reign_Mark,_Ming_Dynasty.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Leica-I-1.jpg/330px-Leica-I-1.jpg",
+    "credit": "Rama · CC BY-SA 2.0 fr，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Leica-I-1.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "新药涨了约两成，明年营收却要往下走：辉瑞的 2027 年指引",
-   "short": "辉瑞的 2027 年指引",
-   "hook": "美国时间 12 月 15 日，辉瑞（Pfizer）发布 2027 年全年业绩指引：…",
+   "title": "营收涨了五成一，AI 收入预计翻近一倍：Jabil 的第一季",
+   "short": "Jabil 的第一季",
+   "hook": "美国电子制造服务商 Jabil 在美国时间 12 月 16 日公布了截至 11 月…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Pfizer_World_Headquarters_Entrance.jpg/330px-Pfizer_World_Headquarters_Entrance.jpg",
-    "credit": "Coolcaesar · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Pfizer_World_Headquarters_Entrance.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wikimedia_Foundation_Servers-8055_02.jpg/330px-Wikimedia_Foundation_Servers-8055_02.jpg",
+    "credit": "Victorgrigas · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_02.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "一天各放五百人，停火却只约了节日几天：俄乌开战以来最大规模的换俘",
-   "short": "俄乌开战以来最大规模的换俘",
-   "hook": "据 BBC、CNN、CBS 和《卫报》12 月 15 日的报道，俄罗斯和乌克兰当天…",
+   "title": "谈了近二十年，签在关税纷争的一年：印度与欧盟签署自由贸易协定",
+   "short": "印度与欧盟签署自由贸易协定",
+   "hook": "据印度媒体和欧洲媒体 12 月 16 日的报道，印度和欧盟当天在布鲁塞尔签署自由贸…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg/330px-Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine%2C_23_May_2025_%28cropped%29.jpg",
-    "credit": "President Of Ukraine · CC0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Hugging_at_exchange_of_prisoners_of_war_event_in_Ukraine,_23_May_2025_(cropped).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg/330px-Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg",
+    "credit": "Frédéric Sierakowski / EC - Audiovisual Service · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Costa,_Narendra_Modi,_and_Ursula_von_der_Leyen_in_India_-_2026.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
-   "place": "新西兰阿胡里里河的日出前",
-   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+   "place": "张家界天子山",
+   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
   },
-  "line": "慢一点也没关系，风会把云吹到该去的地方。",
-  "by": ""
+  "line": "人闲桂花落，夜静春山空。",
+  "by": "王维《鸟鸣涧》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-16.jpg?v=1797373985",
- "teaser": "被贬到贵州驿站之后，他究竟悟到了什么？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-17.jpg?v=1797460672",
+ "teaser": "张衡的地动仪，是在哪一年制成的？",
  "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
