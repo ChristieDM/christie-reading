@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-17T06:46+08:00",
- "date": "2026-12-17",
- "label": "12月17日",
- "dayNo": 81,
- "weekday": "周四",
+ "generated": "2026-12-18T06:40+08:00",
+ "date": "2026-12-18",
+ "label": "12月18日",
+ "dayNo": 82,
+ "weekday": "周五",
  "pigment": {
-  "name": "石绿",
-  "light": "#38715E",
-  "lightInk": "#295B4B",
-  "dark": "#6BB398"
+  "name": "花青",
+  "light": "#336384",
+  "lightInk": "#26506D",
+  "dark": "#79AACD"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,52 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "造出地动仪的太史令，身后多被当作文学家来读：张衡",
-   "short": "张衡",
-   "hook": "今天值得学的，是张衡把观察和记录连在一起：仪器测到了震动，史官随后记录地震从哪个方…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/EastHanSeismograph.JPG/330px-EastHanSeismograph.JPG",
-    "credit": "Kowloonese · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:EastHanSeismograph.JPG"
-   }
+   "title": "没拿到大学学位，却寄出一封改写数论的信：斯里尼瓦萨·拉马努金",
+   "short": "斯里尼瓦萨·拉马努金",
+   "hook": "今天最值得学的一点，是把直觉写成可供他人检验的记录：拉马努金靠自己推导公式，又把它…",
+   "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从一间暗室到人人手里的镜头：照相机的一百九十年",
-   "short": "照相机的一百九十年",
-   "hook": "照相机的历史比摄影更早：暗箱（camera obscura，拉丁语意为「暗室」）能…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Leica-I-1.jpg/330px-Leica-I-1.jpg",
-    "credit": "Rama · CC BY-SA 2.0 fr，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Leica-I-1.jpg"
-   }
+   "title": "从比黄金还贵到一年七千三百多万吨：铝工业的一百七十年",
+   "short": "铝工业的一百七十年",
+   "hook": "铝是地壳里储量最丰富的金属，但因为它极易与氧结合，直到 19 世纪中叶人类才勉强提…",
+   "image": null
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收涨了五成一，AI 收入预计翻近一倍：Jabil 的第一季",
-   "short": "Jabil 的第一季",
-   "hook": "美国电子制造服务商 Jabil 在美国时间 12 月 16 日公布了截至 11 月…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Wikimedia_Foundation_Servers-8055_02.jpg/330px-Wikimedia_Foundation_Servers-8055_02.jpg",
-    "credit": "Victorgrigas · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_02.jpg"
-   }
+   "title": "营收与新签订单都超预期，股价为何反而跌了三个点：埃森哲的第一季",
+   "short": "埃森哲的第一季",
+   "hook": "12 月 17 日，全球最大 IT 与管理咨询公司埃森哲（Accenture）公布…",
+   "image": null
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "谈了近二十年，签在关税纷争的一年：印度与欧盟签署自由贸易协定",
-   "short": "印度与欧盟签署自由贸易协定",
-   "hook": "据印度媒体和欧洲媒体 12 月 16 日的报道，印度和欧盟当天在布鲁塞尔签署自由贸…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg/330px-Ant%C3%B3nio_Costa%2C_Narendra_Modi%2C_and_Ursula_von_der_Leyen_in_India_-_2026.jpg",
-    "credit": "Frédéric Sierakowski / EC - Audiovisual Service · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Costa,_Narendra_Modi,_and_Ursula_von_der_Leyen_in_India_-_2026.jpg"
-   }
+   "title": "104 比 93 否决「双重多数」：瑞士国民院为何降低对欧协议公投门槛",
+   "short": "瑞士国民院为何降低对欧协议…",
+   "hook": "104 比 93 的程序之争】12 月 16 日晚，经过六天辩论，瑞士议会下院「国…",
+   "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "人闲桂花落，夜静春山空。",
-  "by": "王维《鸟鸣涧》"
+  "line": "今天读不完也不要紧，书页会一直等你。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-17.jpg?v=1797460672",
- "teaser": "张衡的地动仪，是在哪一年制成的？",
- "teaserPiece": 1,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-18.jpg?v=1797547195",
+ "teaser": "一磅铝曾卖 545 美元，怎么跌成两毛多？",
+ "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
