@@ -21,7 +21,11 @@
    "title": "没拿到大学学位，却寄出一封改写数论的信：斯里尼瓦萨·拉马努金",
    "short": "斯里尼瓦萨·拉马努金",
    "hook": "今天最值得学的一点，是把直觉写成可供他人检验的记录：拉马努金靠自己推导公式，又把它…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/330px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
+    "credit": "佚名 · CC BY 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg"
+   }
   },
   {
    "n": 2,
@@ -30,7 +34,11 @@
    "title": "从比黄金还贵到一年七千三百多万吨：铝工业的一百七十年",
    "short": "铝工业的一百七十年",
    "hook": "铝是地壳里储量最丰富的金属，但因为它极易与氧结合，直到 19 世纪中叶人类才勉强提…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg/330px-Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg",
+    "credit": "Iain Cameron · CC BY 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg"
+   }
   },
   {
    "n": 3,
@@ -39,7 +47,11 @@
    "title": "营收与新签订单都超预期，股价为何反而跌了三个点：埃森哲的第一季",
    "short": "埃森哲的第一季",
    "hook": "12 月 17 日，全球最大 IT 与管理咨询公司埃森哲（Accenture）公布…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Grand_Canal_Square_-_panoramio.jpg/330px-Grand_Canal_Square_-_panoramio.jpg",
+    "credit": "William Murphy · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Canal_Square_-_panoramio.jpg"
+   }
   },
   {
    "n": 4,
@@ -48,7 +60,11 @@
    "title": "104 比 93 否决「双重多数」：瑞士国民院为何降低对欧协议公投门槛",
    "short": "瑞士国民院为何降低对欧协议…",
    "hook": "104 比 93 的程序之争】12 月 16 日晚，经过六天辩论，瑞士议会下院「国…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bundeshaus_-_Nationalratsratssaal_-_001.jpg/330px-Bundeshaus_-_Nationalratsratssaal_-_001.jpg",
+    "credit": "John Doe（德语维基） · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Bundeshaus_-_Nationalratsratssaal_-_001.jpg"
+   }
   }
  ],
  "fallback": {
