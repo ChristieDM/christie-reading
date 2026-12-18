@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-18T06:40+08:00",
- "date": "2026-12-18",
- "label": "12月18日",
- "dayNo": 82,
- "weekday": "周五",
+ "generated": "2026-12-19T06:47+08:00",
+ "date": "2026-12-19",
+ "label": "12月19日",
+ "dayNo": 83,
+ "weekday": "周六",
  "pigment": {
-  "name": "花青",
-  "light": "#336384",
-  "lightInk": "#26506D",
-  "dark": "#79AACD"
+  "name": "靛蓝",
+  "light": "#364578",
+  "lightInk": "#2E3C6B",
+  "dark": "#8FA0D6"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "没拿到大学学位，却寄出一封改写数论的信：斯里尼瓦萨·拉马努金",
-   "short": "斯里尼瓦萨·拉马努金",
-   "hook": "今天最值得学的一点，是把直觉写成可供他人检验的记录：拉马努金靠自己推导公式，又把它…",
+   "title": "宁可相信八弧分的偏差，也不放过一个圆：约翰内斯·开普勒",
+   "short": "约翰内斯·开普勒",
+   "hook": "今天最值得学的一点，是不把理论硬套在数据上：开普勒原以为火星轨道是圆，直到计算结果…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg/330px-Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg",
-    "credit": "佚名 · CC BY 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_%28cropped%29.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/JKepler.jpg/330px-JKepler.jpg",
+    "credit": "August Köhler · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:JKepler.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从比黄金还贵到一年七千三百多万吨：铝工业的一百七十年",
-   "short": "铝工业的一百七十年",
-   "hook": "铝是地壳里储量最丰富的金属，但因为它极易与氧结合，直到 19 世纪中叶人类才勉强提…",
+   "title": "从运煤专线到每天约五千列高速列车：铁路两百年",
+   "short": "铁路两百年",
+   "hook": "1825 年 9 月 27 日，英国英格兰东北部的斯托克顿—达灵顿铁路开通。",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg/330px-Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg",
-    "credit": "Iain Cameron · CC BY 2.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Rio_Tinto_Aluminium_smelter_at_Kitimat.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/StocktonDarlingtonOpening.jpg/330px-StocktonDarlingtonOpening.jpg",
+    "credit": "John Dobbin · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:StocktonDarlingtonOpening.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收与新签订单都超预期，股价为何反而跌了三个点：埃森哲的第一季",
-   "short": "埃森哲的第一季",
-   "hook": "12 月 17 日，全球最大 IT 与管理咨询公司埃森哲（Accenture）公布…",
+   "title": "花 290 亿美元买下「对手」，监管却以一比一平局放行：Sysco 完成收购 Restaurant Depot",
+   "short": "Sysco 完成收购 Re…",
+   "hook": "2026 年 12 月 16 日，美国食品服务配送公司 Sysco 宣布完成对 J…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Grand_Canal_Square_-_panoramio.jpg/330px-Grand_Canal_Square_-_panoramio.jpg",
-    "credit": "William Murphy · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Grand_Canal_Square_-_panoramio.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/SyscoHQHouston.JPG/330px-SyscoHQHouston.JPG",
+    "credit": "WhisperToMe · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:SyscoHQHouston.JPG"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "104 比 93 否决「双重多数」：瑞士国民院为何降低对欧协议公投门槛",
-   "short": "瑞士国民院为何降低对欧协议…",
-   "hook": "104 比 93 的程序之争】12 月 16 日晚，经过六天辩论，瑞士议会下院「国…",
+   "title": "核动力潜艇只得到一句「择机再谈」：李在明与特朗普的海湖庄园会晤",
+   "short": "李在明与特朗普的海湖庄园会晤",
+   "hook": "一场临时敲定的会晤】美国时间 12 月 18 日下午，韩国总统李在明与美国总统特朗…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bundeshaus_-_Nationalratsratssaal_-_001.jpg/330px-Bundeshaus_-_Nationalratsratssaal_-_001.jpg",
-    "credit": "John Doe（德语维基） · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Bundeshaus_-_Nationalratsratssaal_-_001.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_%2854748578568%29.jpg/330px-President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_%2854748578568%29.jpg",
+    "credit": "The White House · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_(54748578568).jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "今天读不完也不要紧，书页会一直等你。",
-  "by": ""
+  "line": "江流天地外，山色有无中。",
+  "by": "王维《汉江临泛》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-18.jpg?v=1797547195",
- "teaser": "一磅铝曾卖 545 美元，怎么跌成两毛多？",
- "teaserPiece": 2,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-19.jpg?v=1797634021",
+ "teaser": "290 亿美元买下对手，监管为何没挡住？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
