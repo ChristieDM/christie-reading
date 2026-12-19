@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-19T06:47+08:00",
- "date": "2026-12-19",
- "label": "12月19日",
- "dayNo": 83,
- "weekday": "周六",
+ "generated": "2026-12-20T06:39+08:00",
+ "date": "2026-12-20",
+ "label": "12月20日",
+ "dayNo": 84,
+ "weekday": "周日",
  "pigment": {
-  "name": "靛蓝",
-  "light": "#364578",
-  "lightInk": "#2E3C6B",
-  "dark": "#8FA0D6"
+  "name": "藕荷",
+  "light": "#7A5272",
+  "lightInk": "#684060",
+  "dark": "#C19ABA"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "宁可相信八弧分的偏差，也不放过一个圆：约翰内斯·开普勒",
-   "short": "约翰内斯·开普勒",
-   "hook": "今天最值得学的一点，是不把理论硬套在数据上：开普勒原以为火星轨道是圆，直到计算结果…",
+   "title": "生前从没在书脊上印过真名：简·奥斯汀",
+   "short": "简·奥斯汀",
+   "hook": "今天最值得学的一点，是把有限的生活半径写深写透：奥斯汀一生未曾远游，却靠对乡绅客厅…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/JKepler.jpg/330px-JKepler.jpg",
-    "credit": "August Köhler · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:JKepler.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/330px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
+    "credit": "Cassandra Austen · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从运煤专线到每天约五千列高速列车：铁路两百年",
-   "short": "铁路两百年",
-   "hook": "1825 年 9 月 27 日，英国英格兰东北部的斯托克顿—达灵顿铁路开通。",
+   "title": "把未知的灾祸算成一张保单：现代保险业三百五十年",
+   "short": "现代保险业三百五十年",
+   "hook": "大多数行业卖的是看得见的商品，保险卖的却是一份承诺：平时你交一笔小钱，真出大事时由…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/StocktonDarlingtonOpening.jpg/330px-StocktonDarlingtonOpening.jpg",
-    "credit": "John Dobbin · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:StocktonDarlingtonOpening.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg/330px-Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg",
+    "credit": "Colin · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "花 290 亿美元买下「对手」，监管却以一比一平局放行：Sysco 完成收购 Restaurant Depot",
-   "short": "Sysco 完成收购 Re…",
-   "hook": "2026 年 12 月 16 日，美国食品服务配送公司 Sysco 宣布完成对 J…",
+   "title": "营收跌了一成一、大中华区跌近三成，毛利率却反升：耐克的第二季",
+   "short": "耐克的第二季",
+   "hook": "2026 年 12 月 17 日盘后，耐克（NIKE, Inc.）交出了截至 11…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/SyscoHQHouston.JPG/330px-SyscoHQHouston.JPG",
-    "credit": "WhisperToMe · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:SyscoHQHouston.JPG"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nikeworldheadquarters.jpg/330px-Nikeworldheadquarters.jpg",
+    "credit": "Coolcaesar · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "核动力潜艇只得到一句「择机再谈」：李在明与特朗普的海湖庄园会晤",
-   "short": "李在明与特朗普的海湖庄园会晤",
-   "hook": "一场临时敲定的会晤】美国时间 12 月 18 日下午，韩国总统李在明与美国总统特朗…",
+   "title": "七次动用 49.3、挺过十四次不信任案：法国 2027 年预算为何「不经投票」通过",
+   "short": "法国 2027 年预算为何…",
+   "hook": "当地时间 2026 年 12 月 18 日晚，法国议会终于走完 2027 年国家预…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_%2854748578568%29.jpg/330px-President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_%2854748578568%29.jpg",
-    "credit": "The White House · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_bilateral_meeting_with_President_Lee_Jae-myung_of_the_Republic_of_Korea_(54748578568).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg/330px-Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg",
+    "credit": "DXR · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
-   "place": "瑞典古尔马斯森林的山毛榉与蕨",
-   "credit": "W.carter · CC0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
+   "place": "沙斯塔山与锡斯基尤湖",
+   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
   },
-  "line": "江流天地外，山色有无中。",
-  "by": "王维《汉江临泛》"
+  "line": "先深呼吸一次，再翻开下一页。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-19.jpg?v=1797634021",
- "teaser": "290 亿美元买下对手，监管为何没挡住？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-20.jpg?v=1797719966",
+ "teaser": "营收跌了一成一，耐克毛利率为何反升？",
  "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
