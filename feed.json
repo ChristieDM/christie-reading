@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-20T06:39+08:00",
- "date": "2026-12-20",
- "label": "12月20日",
- "dayNo": 84,
- "weekday": "周日",
+ "generated": "2026-12-21T06:38+08:00",
+ "date": "2026-12-21",
+ "label": "12月21日",
+ "dayNo": 85,
+ "weekday": "周一",
  "pigment": {
-  "name": "藕荷",
-  "light": "#7A5272",
-  "lightInk": "#684060",
-  "dark": "#C19ABA"
+  "name": "朱砂",
+  "light": "#AE3629",
+  "lightInk": "#972D21",
+  "dark": "#DC796A"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "生前从没在书脊上印过真名：简·奥斯汀",
-   "short": "简·奥斯汀",
-   "hook": "今天最值得学的一点，是把有限的生活半径写深写透：奥斯汀一生未曾远游，却靠对乡绅客厅…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/330px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg",
-    "credit": "Cassandra Austen · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg"
-   }
+   "title": "先让果蝇变异，再警告辐射不是无害的：赫尔曼·穆勒",
+   "short": "赫尔曼·穆勒",
+   "hook": "实验成功，不等于结论可以推到所有剂量、所有场合：穆勒证明了辐射能改写基因，也提醒后…",
+   "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "把未知的灾祸算成一张保单：现代保险业三百五十年",
-   "short": "现代保险业三百五十年",
-   "hook": "大多数行业卖的是看得见的商品，保险卖的却是一份承诺：平时你交一笔小钱，真出大事时由…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg/330px-Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg",
-    "credit": "Colin · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Lloyd%27s_Building_-_Atrium_11th_floor_looking_at_the_Walkie-Talkie.jpg"
-   }
+   "title": "先把煤拉出矿井，再把人送进下一座城：铁路的两百年",
+   "short": "铁路的两百年",
+   "hook": "矿井里很早就有木轨、铁轨和马拉的矿车。",
+   "image": null
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "营收跌了一成一、大中华区跌近三成，毛利率却反升：耐克的第二季",
-   "short": "耐克的第二季",
-   "hook": "2026 年 12 月 17 日盘后，耐克（NIKE, Inc.）交出了截至 11…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nikeworldheadquarters.jpg/330px-Nikeworldheadquarters.jpg",
-    "credit": "Coolcaesar · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Nikeworldheadquarters.jpg"
-   }
+   "title": "单季营收 636 亿美元、毛利率高达 87%，股价为何反跌 6.2%：美光的第一季",
+   "short": "美光的第一季",
+   "hook": "【一份近乎「离谱」的创纪录财报】2026 年 12 月 17 日，美光科技（Mic…",
+   "image": null
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "七次动用 49.3、挺过十四次不信任案：法国 2027 年预算为何「不经投票」通过",
-   "short": "法国 2027 年预算为何…",
-   "hook": "当地时间 2026 年 12 月 18 日晚，法国议会终于走完 2027 年国家预…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg/330px-Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg",
-    "credit": "DXR · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg"
-   }
+   "title": "73 比 25 通过、却只续期六个月：美国参议院为何给 FISA 702 条款设下 45 天「解密门槛」",
+   "short": "美国参议院为何给 FISA…",
+   "hook": "美东时间 2026 年 12 月 20 日凌晨，美国参议院以 73 比 25 通过…",
+   "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "先深呼吸一次，再翻开下一页。",
-  "by": ""
+  "line": "行到水穷处，坐看云起时。",
+  "by": "王维《终南别业》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-20.jpg?v=1797719966",
- "teaser": "营收跌了一成一，耐克毛利率为何反升？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-21.jpg?v=1797806261",
+ "teaser": "单季毛利率高达 87%，美光股价为何反跌？",
  "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
