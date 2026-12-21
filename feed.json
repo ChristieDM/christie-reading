@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-21T06:38+08:00",
- "date": "2026-12-21",
- "label": "12月21日",
- "dayNo": 85,
- "weekday": "周一",
+ "generated": "2026-12-22T06:37+08:00",
+ "date": "2026-12-22",
+ "label": "12月22日",
+ "dayNo": 86,
+ "weekday": "周二",
  "pigment": {
-  "name": "朱砂",
-  "light": "#AE3629",
-  "lightInk": "#972D21",
-  "dark": "#DC796A"
+  "name": "赭石",
+  "light": "#9E572E",
+  "lightInk": "#854723",
+  "dark": "#D49368"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,52 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "先让果蝇变异，再警告辐射不是无害的：赫尔曼·穆勒",
-   "short": "赫尔曼·穆勒",
-   "hook": "实验成功，不等于结论可以推到所有剂量、所有场合：穆勒证明了辐射能改写基因，也提醒后…",
-   "image": null
+   "title": "最后一幕还没写完，首演上指挥把乐队停住了：贾科莫·普契尼",
+   "short": "贾科莫·普契尼",
+   "hook": "首演不是终审：一部被喝倒彩的戏，可以改到能站住；一部没写完的作品，也可以把「写到哪…",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Giacomo_Puccini_%281924%29_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg/330px-Giacomo_Puccini_%281924%29_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg",
+    "credit": "Attilio Badodi (restoration by Adam Cuerden) · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_(1924)_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg"
+   }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "先把煤拉出矿井，再把人送进下一座城：铁路的两百年",
-   "short": "铁路的两百年",
-   "hook": "矿井里很早就有木轨、铁轨和马拉的矿车。",
-   "image": null
+   "title": "从一条无线电报到客厅里的喇叭：广播的一百年",
+   "short": "广播的一百年",
+   "hook": "技术本身决定不了媒介形态：无线电最初用来点对点发电报，真正把它变成百年产业的，是固…",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flint_Radio_Co_1930s_radios.jpg/330px-Flint_Radio_Co_1930s_radios.jpg",
+    "credit": "Joe Mabel · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Flint_Radio_Co_1930s_radios.jpg"
+   }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "单季营收 636 亿美元、毛利率高达 87%，股价为何反跌 6.2%：美光的第一季",
-   "short": "美光的第一季",
-   "hook": "【一份近乎「离谱」的创纪录财报】2026 年 12 月 17 日，美光科技（Mic…",
-   "image": null
+   "title": "花 9.93 亿美元买下卖车网站，银行为什么自己下场做流量入口：Capital One 收购 Cars.com",
+   "short": "Capital One 收…",
+   "hook": "当放贷本身越来越同质化，银行真正抢的是「买车前最后一公里」的决定权——谁先在选车页…",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CapitalOneHQ_body.jpg/330px-CapitalOneHQ_body.jpg",
+    "credit": "Jmswllms0 · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:CapitalOneHQ_body.jpg"
+   }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "73 比 25 通过、却只续期六个月：美国参议院为何给 FISA 702 条款设下 45 天「解密门槛」",
-   "short": "美国参议院为何给 FISA…",
-   "hook": "美东时间 2026 年 12 月 20 日凌晨，美国参议院以 73 比 25 通过…",
-   "image": null
+   "title": "半年拉锯谈崩，2035 减排与「欧洲制造」一起推给明年：欧盟汽车与产业规则为何在年底卡死",
+   "short": "欧盟汽车与产业规则为何在年…",
+   "hook": "两份表面上关于「环保」和「制造」的法案之所以一起卡死，是因为欧盟 27 国在「保护…",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/330px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+    "credit": "EmDee · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
-   "place": "英格兰约克郡斯韦尔代尔",
-   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
+   "place": "新西兰阿胡里里河的日出前",
+   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
   },
-  "line": "行到水穷处，坐看云起时。",
-  "by": "王维《终南别业》"
+  "line": "山不催人，水也不赶路，你可以按自己的速度来。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-21.jpg?v=1797806261",
- "teaser": "单季毛利率高达 87%，美光股价为何反跌？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-22.jpg?v=1797892623",
+ "teaser": "《图兰朵》首演夜，指挥为何突然停下乐队？",
+ "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
