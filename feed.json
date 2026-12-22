@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-22T06:37+08:00",
- "date": "2026-12-22",
- "label": "12月22日",
- "dayNo": 86,
- "weekday": "周二",
+ "generated": "2026-12-23T06:31+08:00",
+ "date": "2026-12-23",
+ "label": "12月23日",
+ "dayNo": 87,
+ "weekday": "周三",
  "pigment": {
-  "name": "赭石",
-  "light": "#9E572E",
-  "lightInk": "#854723",
-  "dark": "#D49368"
+  "name": "藤黄",
+  "light": "#C1911F",
+  "lightInk": "#7B5514",
+  "dark": "#E0BA52"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,67 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "最后一幕还没写完，首演上指挥把乐队停住了：贾科莫·普契尼",
-   "short": "贾科莫·普契尼",
-   "hook": "首演不是终审：一部被喝倒彩的戏，可以改到能站住；一部没写完的作品，也可以把「写到哪…",
+   "title": "还没踏足埃及，就替三千年象形文字找回声音：让-弗朗索瓦·商博良",
+   "short": "让-弗朗索瓦·商博良",
+   "hook": "面对看起来「全是图画」的陌生系统，别急着照表面猜意思——先找能对照的锚点，再验证它…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Giacomo_Puccini_%281924%29_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg/330px-Giacomo_Puccini_%281924%29_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg",
-    "credit": "Attilio Badodi (restoration by Adam Cuerden) · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_(1924)_-_Archivio_Storico_Ricordi_FOTO003293_-_Restoration.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg/330px-Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg",
+    "credit": "Léon Cogniet · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion,_by_L%C3%A9on_Cogniet.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从一条无线电报到客厅里的喇叭：广播的一百年",
-   "short": "广播的一百年",
-   "hook": "技术本身决定不了媒介形态：无线电最初用来点对点发电报，真正把它变成百年产业的，是固…",
+   "title": "把空气变成粮食的一百一十年：合成氨与化肥工业",
+   "short": "合成氨与化肥工业",
+   "hook": "一项工业技术能同时成为人类生存的底座与环境治理的难题：决定走向的，从来不只是反应釜…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Flint_Radio_Co_1930s_radios.jpg/330px-Flint_Radio_Co_1930s_radios.jpg",
-    "credit": "Joe Mabel · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Flint_Radio_Co_1930s_radios.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ammoniak-Reaktor_1913_Oppau_%28retuschiert%29.jpg/330px-Ammoniak-Reaktor_1913_Oppau_%28retuschiert%29.jpg",
+    "credit": "BASF Corporate History · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "花 9.93 亿美元买下卖车网站，银行为什么自己下场做流量入口：Capital One 收购 Cars.com",
-   "short": "Capital One 收…",
-   "hook": "当放贷本身越来越同质化，银行真正抢的是「买车前最后一公里」的决定权——谁先在选车页…",
+   "title": "估值两月跳涨近四成、出价约 30 亿欧元：SAP 为何重金洽购 AI 财务规划新秀 Pigment",
+   "short": "SAP 为何重金洽购 AI…",
+   "hook": "当传统巨头愿意按约 30 倍年化营收买下一家年轻软件公司，买的不只是它现在的百来个…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/CapitalOneHQ_body.jpg/330px-CapitalOneHQ_body.jpg",
-    "credit": "Jmswllms0 · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:CapitalOneHQ_body.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sap-wdf.jpg/330px-Sap-wdf.jpg",
+    "credit": "MichaelBr90 · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Sap-wdf.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "半年拉锯谈崩，2035 减排与「欧洲制造」一起推给明年：欧盟汽车与产业规则为何在年底卡死",
-   "short": "欧盟汽车与产业规则为何在年…",
-   "hook": "两份表面上关于「环保」和「制造」的法案之所以一起卡死，是因为欧盟 27 国在「保护…",
+   "title": "只差两席没凑齐法定人数，米莱力推的美阿贸易协定为何在参议院卡壳",
+   "short": "只差两席没凑齐法定人数，米…",
+   "hook": "签字仪式可以靠两国元首的私人默契完成，但一份只能「全盘通过或否决」的贸易协定，最终…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/330px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
-    "credit": "EmDee · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Congreso_Nacional_Buenos_Aires.jpg/330px-Congreso_Nacional_Buenos_Aires.jpg",
+    "credit": "Jacobo Tarrío · CC BY 2.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Congreso_Nacional_Buenos_Aires.jpg"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
-   "place": "新西兰阿胡里里河的日出前",
-   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+   "place": "张家界天子山",
+   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
   },
-  "line": "山不催人，水也不赶路，你可以按自己的速度来。",
-  "by": ""
+  "line": "明月松间照，清泉石上流。",
+  "by": "王维《山居秋暝》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-22.jpg?v=1797892623",
- "teaser": "《图兰朵》首演夜，指挥为何突然停下乐队？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-23.jpg?v=1797978662",
+ "teaser": "没踏足埃及前，他如何读懂了三千年象形文字？",
  "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
