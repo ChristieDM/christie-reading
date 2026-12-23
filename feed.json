@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-23T06:31+08:00",
- "date": "2026-12-23",
- "label": "12月23日",
- "dayNo": 87,
- "weekday": "周三",
+ "generated": "2026-12-24T06:37+08:00",
+ "date": "2026-12-24",
+ "label": "12月24日",
+ "dayNo": 88,
+ "weekday": "周四",
  "pigment": {
-  "name": "藤黄",
-  "light": "#C1911F",
-  "lightInk": "#7B5514",
-  "dark": "#E0BA52"
+  "name": "石绿",
+  "light": "#38715E",
+  "lightInk": "#295B4B",
+  "dark": "#6BB398"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,68 +18,68 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "还没踏足埃及，就替三千年象形文字找回声音：让-弗朗索瓦·商博良",
-   "short": "让-弗朗索瓦·商博良",
-   "hook": "面对看起来「全是图画」的陌生系统，别急着照表面猜意思——先找能对照的锚点，再验证它…",
+   "title": "把自然力学搬进石头，百年后教堂仍在为他争吵：安东尼·高迪",
+   "short": "安东尼·高迪",
+   "hook": "真正能跨越百年的作品，靠的不是生前把每一块砖都盯死，而是把足够清晰的底层规则留给后…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg/330px-Jean-Fran%C3%A7ois_Champollion%2C_by_L%C3%A9on_Cogniet.jpg",
-    "credit": "Léon Cogniet · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Champollion,_by_L%C3%A9on_Cogniet.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Antoni_Gaudi_1878.jpg/330px-Antoni_Gaudi_1878.jpg",
+    "credit": "Pau Audouard Deglaire · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Antoni_Gaudi_1878.jpg"
    }
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "把空气变成粮食的一百一十年：合成氨与化肥工业",
-   "short": "合成氨与化肥工业",
-   "hook": "一项工业技术能同时成为人类生存的底座与环境治理的难题：决定走向的，从来不只是反应釜…",
+   "title": "从 23 分钟水上首航到年运 51 亿人次，每张票却只赚不到 3 美元：商业航空的一百一十年",
+   "short": "商业航空的一百一十年",
+   "hook": "【一张 5 美元船票开启的行业】1914 年 1 月 1 日，美国佛罗里达州「圣彼…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ammoniak-Reaktor_1913_Oppau_%28retuschiert%29.jpg/330px-Ammoniak-Reaktor_1913_Oppau_%28retuschiert%29.jpg",
-    "credit": "BASF Corporate History · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau_(retuschiert).jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Douglas_DC-3%2C_SE-CFP.jpg/330px-Douglas_DC-3%2C_SE-CFP.jpg",
+    "credit": "Towpilot · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3,_SE-CFP.jpg"
    }
   },
   {
    "n": 3,
    "category": "商业分析",
    "icon": "chart.bar.fill",
-   "title": "估值两月跳涨近四成、出价约 30 亿欧元：SAP 为何重金洽购 AI 财务规划新秀 Pigment",
-   "short": "SAP 为何重金洽购 AI…",
-   "hook": "当传统巨头愿意按约 30 倍年化营收买下一家年轻软件公司，买的不只是它现在的百来个…",
+   "title": "无现金时代，为何花 66 亿美元买下 ATM 巨头？Brink's 收购 NCR Atleos 获英国放行",
+   "short": "无现金时代，为何花 66 …",
+   "hook": "12 月 23 日，英国竞争与市场管理局（CMA）正式宣布接受补救方案，批准美国押…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Sap-wdf.jpg/330px-Sap-wdf.jpg",
-    "credit": "MichaelBr90 · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Sap-wdf.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brinks_Geldtransporter_04.jpg/330px-Brinks_Geldtransporter_04.jpg",
+    "credit": "GeorgHH · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Brinks_Geldtransporter_04.jpg"
    }
   },
   {
    "n": 4,
    "category": "政治解读",
    "icon": "building.columns.fill",
-   "title": "只差两席没凑齐法定人数，米莱力推的美阿贸易协定为何在参议院卡壳",
-   "short": "只差两席没凑齐法定人数，米…",
-   "hook": "签字仪式可以靠两国元首的私人默契完成，但一份只能「全盘通过或否决」的贸易协定，最终…",
+   "title": "331 比 0 全票通过，却给盟友设下 150 天倒计时：美国国会芯片管制法案为何让多方同时绷紧神经",
+   "short": "美国国会芯片管制法案为何让…",
+   "hook": "12 月 20 日周日，美国参议院以一致同意通过《出口管制现代化法案》；次日（12…",
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Congreso_Nacional_Buenos_Aires.jpg/330px-Congreso_Nacional_Buenos_Aires.jpg",
-    "credit": "Jacobo Tarrío · CC BY 2.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Congreso_Nacional_Buenos_Aires.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG",
+    "credit": "Martin Falbisoner · CC BY-SA 3.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
    }
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "明月松间照，清泉石上流。",
-  "by": "王维《山居秋暝》"
+  "line": "把手机放远一点，听一会儿窗外的声音。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-23.jpg?v=1797978662",
- "teaser": "没踏足埃及前，他如何读懂了三千年象形文字？",
- "teaserPiece": 1,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-24.jpg?v=1798065478",
+ "teaser": "2027年航司每运一位乘客，预计只赚几美元？",
+ "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
