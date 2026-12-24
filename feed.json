@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-24T06:37+08:00",
- "date": "2026-12-24",
- "label": "12月24日",
- "dayNo": 88,
- "weekday": "周四",
+ "generated": "2026-12-25T06:41+08:00",
+ "date": "2026-12-25",
+ "label": "12月25日",
+ "dayNo": 89,
+ "weekday": "周五",
  "pigment": {
-  "name": "石绿",
-  "light": "#38715E",
-  "lightInk": "#295B4B",
-  "dark": "#6BB398"
+  "name": "花青",
+  "light": "#336384",
+  "lightInk": "#26506D",
+  "dark": "#79AACD"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "把自然力学搬进石头，百年后教堂仍在为他争吵：安东尼·高迪",
-   "short": "安东尼·高迪",
-   "hook": "真正能跨越百年的作品，靠的不是生前把每一块砖都盯死，而是把足够清晰的底层规则留给后…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Antoni_Gaudi_1878.jpg/330px-Antoni_Gaudi_1878.jpg",
-    "credit": "Pau Audouard Deglaire · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Antoni_Gaudi_1878.jpg"
-   }
+   "title": "在战场上独自扛起救护箱，82岁却被自己亲手建的机构请下台：克拉拉·巴顿",
+   "short": "克拉拉·巴顿",
+   "hook": "把一项事业从零点燃，靠的是创始人不计代价的个人热忱；而让它跨过一代人活下去，终究要…",
+   "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从 23 分钟水上首航到年运 51 亿人次，每张票却只赚不到 3 美元：商业航空的一百一十年",
-   "short": "商业航空的一百一十年",
-   "hook": "【一张 5 美元船票开启的行业】1914 年 1 月 1 日，美国佛罗里达州「圣彼…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Douglas_DC-3%2C_SE-CFP.jpg/330px-Douglas_DC-3%2C_SE-CFP.jpg",
-    "credit": "Towpilot · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-3,_SE-CFP.jpg"
-   }
+   "title": "58个铁箱子把装卸费砍掉97%，也把全球贸易装进同一把尺子：集装箱航运业",
+   "short": "集装箱航运业",
+   "hook": "很多彻底重塑世界的技术革命，核心并不在某件炫目的发明，而在把最枯燥的衔接接口做成全…",
+   "image": null
   },
   {
    "n": 3,
-   "category": "商业分析",
+   "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "无现金时代，为何花 66 亿美元买下 ATM 巨头？Brink's 收购 NCR Atleos 获英国放行",
-   "short": "无现金时代，为何花 66 …",
-   "hook": "12 月 23 日，英国竞争与市场管理局（CMA）正式宣布接受补救方案，批准美国押…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brinks_Geldtransporter_04.jpg/330px-Brinks_Geldtransporter_04.jpg",
-    "credit": "GeorgHH · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Brinks_Geldtransporter_04.jpg"
-   }
+   "title": "意大利卖自家海底光缆，为何要等美国点头？TIM 7亿欧元剥离Sparkle获批",
+   "short": "意大利卖自家海底光缆，为何…",
+   "hook": "当一项基础设施同时牵动商业现金流与国家安全，决定交易能否落地的往往不只是出价高低，…",
+   "image": null
   },
   {
    "n": 4,
-   "category": "政治解读",
+   "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "331 比 0 全票通过，却给盟友设下 150 天倒计时：美国国会芯片管制法案为何让多方同时绷紧神经",
-   "short": "美国国会芯片管制法案为何让…",
-   "hook": "12 月 20 日周日，美国参议院以一致同意通过《出口管制现代化法案》；次日（12…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG",
-    "credit": "Martin Falbisoner · CC BY-SA 3.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
-   }
+   "title": "躲过元旦 10% 关税悬崖，英欧为何给电动车原产地规则开了三年「会计缓冲」？",
+   "short": "躲过元旦 10% 关税悬崖…",
+   "hook": "跨国产业政策的妥协，常常表现为「口头上保留严格规则、实操上放宽核算口径」，但时间窗…",
+   "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "把手机放远一点，听一会儿窗外的声音。",
-  "by": ""
+  "line": "采菊东篱下，悠然见南山。",
+  "by": "陶渊明《饮酒·其五》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-24.jpg?v=1798065478",
- "teaser": "2027年航司每运一位乘客，预计只赚几美元？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-25.jpg?v=1798152093",
+ "teaser": "58个金属箱，怎么把海运装卸费砍掉97%？",
  "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
