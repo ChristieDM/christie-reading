@@ -21,7 +21,11 @@
    "title": "在战场上独自扛起救护箱，82岁却被自己亲手建的机构请下台：克拉拉·巴顿",
    "short": "克拉拉·巴顿",
    "hook": "把一项事业从零点燃，靠的是创始人不计代价的个人热忱；而让它跨过一代人活下去，终究要…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Portrait_of_Clara_Barton.jpg/330px-Portrait_of_Clara_Barton.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Clara_Barton.jpg"
+   }
   },
   {
    "n": 2,
@@ -30,7 +34,11 @@
    "title": "58个铁箱子把装卸费砍掉97%，也把全球贸易装进同一把尺子：集装箱航运业",
    "short": "集装箱航运业",
    "hook": "很多彻底重塑世界的技术革命，核心并不在某件炫目的发明，而在把最枯燥的衔接接口做成全…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/330px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg",
+    "credit": "Petar Milošević · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg"
+   }
   },
   {
    "n": 3,
@@ -39,7 +47,11 @@
    "title": "意大利卖自家海底光缆，为何要等美国点头？TIM 7亿欧元剥离Sparkle获批",
    "short": "意大利卖自家海底光缆，为何…",
    "hook": "当一项基础设施同时牵动商业现金流与国家安全，决定交易能否落地的往往不只是出价高低，…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Palazzo_delle_Finanze_%28Rome%29.jpg/330px-Palazzo_delle_Finanze_%28Rome%29.jpg",
+    "credit": "Ricardalovesmonuments · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_delle_Finanze_(Rome).jpg"
+   }
   },
   {
    "n": 4,
@@ -48,7 +60,11 @@
    "title": "躲过元旦 10% 关税悬崖，英欧为何给电动车原产地规则开了三年「会计缓冲」？",
    "short": "躲过元旦 10% 关税悬崖…",
    "hook": "跨国产业政策的妥协，常常表现为「口头上保留严格规则、实操上放宽核算口径」，但时间窗…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlaymont_building_2024.jpg/330px-Berlaymont_building_2024.jpg",
+    "credit": "Cbliu · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2024.jpg"
+   }
   }
  ],
  "fallback": {
