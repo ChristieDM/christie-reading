@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-25T06:41+08:00",
- "date": "2026-12-25",
- "label": "12月25日",
- "dayNo": 89,
- "weekday": "周五",
+ "generated": "2026-12-26T06:40+08:00",
+ "date": "2026-12-26",
+ "label": "12月26日",
+ "dayNo": 90,
+ "weekday": "周六",
  "pigment": {
-  "name": "花青",
-  "light": "#336384",
-  "lightInk": "#26506D",
-  "dark": "#79AACD"
+  "name": "靛蓝",
+  "light": "#364578",
+  "lightInk": "#2E3C6B",
+  "dark": "#8FA0D6"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "在战场上独自扛起救护箱，82岁却被自己亲手建的机构请下台：克拉拉·巴顿",
-   "short": "克拉拉·巴顿",
-   "hook": "把一项事业从零点燃，靠的是创始人不计代价的个人热忱；而让它跨过一代人活下去，终究要…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Portrait_of_Clara_Barton.jpg/330px-Portrait_of_Clara_Barton.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Clara_Barton.jpg"
-   }
+   "title": "画出了现代计算机的骨架，生前却一台也没造完：查尔斯·巴贝奇",
+   "short": "查尔斯·巴贝奇",
+   "hook": "超前的蓝图如果脱离当下供应链的制造边界与项目协作，再天才的构想也可能卡在半路。",
+   "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "58个铁箱子把装卸费砍掉97%，也把全球贸易装进同一把尺子：集装箱航运业",
-   "short": "集装箱航运业",
-   "hook": "很多彻底重塑世界的技术革命，核心并不在某件炫目的发明，而在把最枯燥的衔接接口做成全…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg/330px-MAERSK_HANOI_Container_Ship_%28Port_Koper_SIKOP%2C_2023%29.jpg",
-    "credit": "Petar Milošević · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:MAERSK_HANOI_Container_Ship_(Port_Koper_SIKOP,_2023).jpg"
-   }
+   "title": "从一张黑底手骨照到全球 468 亿美元生意：医疗影像的一百三十年",
+   "short": "医疗影像的一百三十年",
+   "hook": "底层物理突破往往由学术与跨界工程师引爆，但真正决定行业格局的，是长达几十年的精密制…",
+   "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "意大利卖自家海底光缆，为何要等美国点头？TIM 7亿欧元剥离Sparkle获批",
-   "short": "意大利卖自家海底光缆，为何…",
-   "hook": "当一项基础设施同时牵动商业现金流与国家安全，决定交易能否落地的往往不只是出价高低，…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Palazzo_delle_Finanze_%28Rome%29.jpg/330px-Palazzo_delle_Finanze_%28Rome%29.jpg",
-    "credit": "Ricardalovesmonuments · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Palazzo_delle_Finanze_(Rome).jpg"
-   }
+   "title": "手握两万家店还要再收近五百家，雷朋母公司为何把北美眼镜店买成闭环？",
+   "short": "手握两万家店还要再收近五百…",
+   "hook": "当一个行业的产品走向高客单、强专业服务与软硬件融合，线下「带专业信任背书的终端入口…",
+   "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "躲过元旦 10% 关税悬崖，英欧为何给电动车原产地规则开了三年「会计缓冲」？",
-   "short": "躲过元旦 10% 关税悬崖…",
-   "hook": "跨国产业政策的妥协，常常表现为「口头上保留严格规则、实操上放宽核算口径」，但时间窗…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlaymont_building_2024.jpg/330px-Berlaymont_building_2024.jpg",
-    "credit": "Cbliu · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2024.jpg"
-   }
+   "title": "关税停火再延半年，芯片与稀土却在门外对峙：中美贸易休战为何「边续约、边亮牌」？",
+   "short": "中美贸易休战为何「边续约、…",
+   "hook": "大国经贸休战往往不是矛盾消失，而是把最容易伤及宏观大盘的全面关税先按住，再把博弈集…",
+   "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
-   "place": "瑞典古尔马斯森林的山毛榉与蕨",
-   "credit": "W.carter · CC0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
+   "place": "沙斯塔山与锡斯基尤湖",
+   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
   },
-  "line": "采菊东篱下，悠然见南山。",
-  "by": "陶渊明《饮酒·其五》"
+  "line": "一盏灯、一杯茶、一页书，就是很好的一晚。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-25.jpg?v=1798152093",
- "teaser": "58个金属箱，怎么把海运装卸费砍掉97%？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-26.jpg?v=1798238445",
+ "teaser": "1895年首张X光手骨照片，拍的是谁的手？",
  "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
