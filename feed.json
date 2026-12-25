@@ -21,7 +21,11 @@
    "title": "画出了现代计算机的骨架，生前却一台也没造完：查尔斯·巴贝奇",
    "short": "查尔斯·巴贝奇",
    "hook": "超前的蓝图如果脱离当下供应链的制造边界与项目协作，再天才的构想也可能卡在半路。",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/330px-Charles_Babbage_-_1860.jpg",
+    "credit": "佚名 · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg"
+   }
   },
   {
    "n": 2,
@@ -30,7 +34,11 @@
    "title": "从一张黑底手骨照到全球 468 亿美元生意：医疗影像的一百三十年",
    "short": "医疗影像的一百三十年",
    "hook": "底层物理突破往往由学术与跨界工程师引爆，但真正决定行业格局的，是长达几十年的精密制…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/330px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
+    "credit": "Wilhelm Röntgen · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
+   }
   },
   {
    "n": 3,
@@ -39,7 +47,11 @@
    "title": "手握两万家店还要再收近五百家，雷朋母公司为何把北美眼镜店买成闭环？",
    "short": "手握两万家店还要再收近五百…",
    "hook": "当一个行业的产品走向高客单、强专业服务与软硬件融合，线下「带专业信任背书的终端入口…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/U.S._Navy_Lt._Cmdr._Patricia_Anderson%2C_an_optometrist_with_the_Naval_Reserve%2C_performs_an_eye_exam_at_the_Alaska_National_Guard_armory_in_Nome%2C_Alaska%2C_April_16%2C_2012_120416-F-ZH346-001.jpg/330px-thumbnail.jpg",
+    "credit": "Maj Guy Hayes · 公有领域，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Lt._Cmdr._Patricia_Anderson,_an_optometrist_with_the_Naval_Reserve,_performs_an_eye_exam_at_the_Alaska_National_Guard_armory_in_Nome,_Alaska,_April_16,_2012_120416-F-ZH346-001.jpg"
+   }
   },
   {
    "n": 4,
@@ -48,7 +60,11 @@
    "title": "关税停火再延半年，芯片与稀土却在门外对峙：中美贸易休战为何「边续约、边亮牌」？",
    "short": "中美贸易休战为何「边续约、…",
    "hook": "大国经贸休战往往不是矛盾消失，而是把最容易伤及宏观大盘的全面关税先按住，再把博弈集…",
-   "image": null
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg/330px-U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg",
+    "credit": "Sealy j · CC BY-SA 4.0，Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg"
+   }
   }
  ],
  "fallback": {
