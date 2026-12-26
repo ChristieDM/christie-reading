@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-26T06:41+08:00",
- "date": "2026-12-26",
- "label": "12月26日",
- "dayNo": 90,
- "weekday": "周六",
+ "generated": "2026-12-27T06:34+08:00",
+ "date": "2026-12-27",
+ "label": "12月27日",
+ "dayNo": 91,
+ "weekday": "周日",
  "pigment": {
-  "name": "靛蓝",
-  "light": "#364578",
-  "lightInk": "#2E3C6B",
-  "dark": "#8FA0D6"
+  "name": "藕荷",
+  "light": "#7A5272",
+  "lightInk": "#684060",
+  "dark": "#C19ABA"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,67 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "画出了现代计算机的骨架，生前却一台也没造完：查尔斯·巴贝奇",
-   "short": "查尔斯·巴贝奇",
-   "hook": "超前的蓝图如果脱离当下供应链的制造边界与项目协作，再天才的构想也可能卡在半路。",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Charles_Babbage_-_1860.jpg/330px-Charles_Babbage_-_1860.jpg",
-    "credit": "佚名 · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg"
-   }
+   "title": "拒绝纳粹招揽、前线劳军三年，却被故乡骂了半个世纪：玛琳·黛德丽",
+   "short": "玛琳·黛德丽",
+   "hook": "在时代大潮裹挟之下守住个人底线，往往要做好在很长一段时间里不被故土理解的准备。",
+   "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从一张黑底手骨照到全球 468 亿美元生意：医疗影像的一百三十年",
-   "short": "医疗影像的一百三十年",
-   "hook": "底层物理突破往往由学术与跨界工程师引爆，但真正决定行业格局的，是长达几十年的精密制…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg/330px-First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg",
-    "credit": "Wilhelm Röntgen · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig%27s_hand_-_18951222.jpg"
-   }
+   "title": "一块售价抵得上一辆轿车的石英表，如何把瑞士制表业逼进奢侈品赛道？",
+   "short": "一块售价抵得上一辆轿车的石…",
+   "hook": "当一项新技术把你的核心功能打成白菜价时，活下来的办法往往不是死磕性价比，而是重新定…",
+   "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "手握两万家店还要再收近五百家，雷朋母公司为何把北美眼镜店买成闭环？",
-   "short": "手握两万家店还要再收近五百…",
-   "hook": "当一个行业的产品走向高客单、强专业服务与软硬件融合，线下「带专业信任背书的终端入口…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/U.S._Navy_Lt._Cmdr._Patricia_Anderson%2C_an_optometrist_with_the_Naval_Reserve%2C_performs_an_eye_exam_at_the_Alaska_National_Guard_armory_in_Nome%2C_Alaska%2C_April_16%2C_2012_120416-F-ZH346-001.jpg/330px-thumbnail.jpg",
-    "credit": "Maj Guy Hayes · 公有领域，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:U.S._Navy_Lt._Cmdr._Patricia_Anderson,_an_optometrist_with_the_Naval_Reserve,_performs_an_eye_exam_at_the_Alaska_National_Guard_armory_in_Nome,_Alaska,_April_16,_2012_120416-F-ZH346-001.jpg"
-   }
+   "title": "私募交权、11.45 亿欧元债务全转股：10.9 万人的客服巨头 Konecta 为何走到这一步？",
+   "short": "10.9 万人的客服巨头 …",
+   "hook": "当行业遇到技术范式切换时，资产负债表上的高杠杆会成倍放大转型阵痛，先活下来才有资格…",
+   "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "关税停火再延半年，芯片与稀土却在门外对峙：中美贸易休战为何「边续约、边亮牌」？",
-   "short": "中美贸易休战为何「边续约、…",
-   "hook": "大国经贸休战往往不是矛盾消失，而是把最容易伤及宏观大盘的全面关税先按住，再把博弈集…",
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg/330px-U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg",
-    "credit": "Sealy j · CC BY-SA 4.0，Wikimedia Commons",
-    "source": "https://commons.wikimedia.org/wiki/File:U.S._Treasury_Building_and_Albert_Gallatin_Statue.jpg"
-   }
+   "title": "151.66 万亿日元创纪录预算落地：日本为何在税收新高之际仍引发债市警惕？",
+   "short": "日本为何在税收新高之际仍引…",
+   "hook": "看懂一份国家预算，既要看创纪录的总盘子，更要盯紧利息支出增速和未写明财源的政策承诺。",
+   "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "一盏灯、一杯茶、一页书，就是很好的一晚。",
-  "by": ""
+  "line": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
+  "by": "苏轼《定风波》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-26.jpg?v=1798238445",
- "teaser": "1895年首张X光手骨照片，拍的是谁的手？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-27.jpg?v=1798324499",
+ "teaser": "1969年首款石英表，标价竟堪比一辆什么？",
  "teaserPiece": 2,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
