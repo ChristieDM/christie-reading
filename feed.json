@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-27T06:34+08:00",
- "date": "2026-12-27",
- "label": "12月27日",
- "dayNo": 91,
- "weekday": "周日",
+ "generated": "2026-12-28T06:42+08:00",
+ "date": "2026-12-28",
+ "label": "12月28日",
+ "dayNo": 92,
+ "weekday": "周一",
  "pigment": {
-  "name": "藕荷",
-  "light": "#7A5272",
-  "lightInk": "#684060",
-  "dark": "#C19ABA"
+  "name": "朱砂",
+  "light": "#AE3629",
+  "lightInk": "#972D21",
+  "dark": "#DC796A"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,52 +18,52 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "拒绝纳粹招揽、前线劳军三年，却被故乡骂了半个世纪：玛琳·黛德丽",
-   "short": "玛琳·黛德丽",
-   "hook": "在时代大潮裹挟之下守住个人底线，往往要做好在很长一段时间里不被故土理解的准备。",
+   "title": "写下计算机蓝图、又曾主张先发制人：在数学与冷战之间奔跑的约翰·冯·诺依曼",
+   "short": "在数学与冷战之间奔跑的约翰…",
+   "hook": "顶级的洞察往往来自打破学科边界的迁移能力，但越是掌握强大工具的人，越要把技术理性放…",
    "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "一块售价抵得上一辆轿车的石英表，如何把瑞士制表业逼进奢侈品赛道？",
-   "short": "一块售价抵得上一辆轿车的石…",
-   "hook": "当一项新技术把你的核心功能打成白菜价时，活下来的办法往往不是死磕性价比，而是重新定…",
+   "title": "每瓦 130 美元跌到一毛钱，装机逼近 3 太瓦：光伏工业为何开始发愁「电太多」？",
+   "short": "光伏工业为何开始发愁「电太…",
+   "hook": "一项技术一旦跨越「造得便宜」的门槛，真正的瓶颈就会从工厂转移到基础设施与系统协同。",
    "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "私募交权、11.45 亿欧元债务全转股：10.9 万人的客服巨头 Konecta 为何走到这一步？",
-   "short": "10.9 万人的客服巨头 …",
-   "hook": "当行业遇到技术范式切换时，资产负债表上的高杠杆会成倍放大转型阵痛，先活下来才有资格…",
+   "title": "连拒四次报价、第五次松口：302 亿英镑收购帝国品牌，两大烟草巨头在算什么账？",
+   "short": "302 亿英镑收购帝国品牌…",
+   "hook": "并购案里的「高溢价」永远只是相对过去市场定价的折扣补偿，并不自动等同于资产的长期内…",
    "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "151.66 万亿日元创纪录预算落地：日本为何在税收新高之际仍引发债市警惕？",
-   "short": "日本为何在税收新高之际仍引…",
-   "hook": "看懂一份国家预算，既要看创纪录的总盘子，更要盯紧利息支出增速和未写明财源的政策承诺。",
+   "title": "圣诞夜后的紧急斡旋：57 国一致通过四年轮值方案，欧安组织为何险些在元旦「断档」？",
+   "short": "57 国一致通过四年轮值方…",
+   "hook": "多边机制里的「一揽子妥协」往往不是分歧消失的证明，而是各方都不愿承担彻底停摆代价时…",
    "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
-   "place": "英格兰约克郡斯韦尔代尔",
-   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
+   "place": "新西兰阿胡里里河的日出前",
+   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
   },
-  "line": "竹杖芒鞋轻胜马，谁怕？一蓑烟雨任平生。",
-  "by": "苏轼《定风波》"
+  "line": "慢一点也没关系，风会把云吹到该去的地方。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-27.jpg?v=1798324499",
- "teaser": "1969年首款石英表，标价竟堪比一辆什么？",
- "teaserPiece": 2,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-28.jpg?v=1798411314",
+ "teaser": "连拒四次后，这家老牌烟草巨头为何松口？",
+ "teaserPiece": 3,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
