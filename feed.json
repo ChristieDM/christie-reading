@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-28T06:42+08:00",
- "date": "2026-12-28",
- "label": "12月28日",
- "dayNo": 92,
- "weekday": "周一",
+ "generated": "2026-12-29T06:33+08:00",
+ "date": "2026-12-29",
+ "label": "12月29日",
+ "dayNo": 93,
+ "weekday": "周二",
  "pigment": {
-  "name": "朱砂",
-  "light": "#AE3629",
-  "lightInk": "#972D21",
-  "dark": "#DC796A"
+  "name": "赭石",
+  "light": "#9E572E",
+  "lightInk": "#854723",
+  "dark": "#D49368"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,52 +18,52 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "写下计算机蓝图、又曾主张先发制人：在数学与冷战之间奔跑的约翰·冯·诺依曼",
-   "short": "在数学与冷战之间奔跑的约翰…",
-   "hook": "顶级的洞察往往来自打破学科边界的迁移能力，但越是掌握强大工具的人，越要把技术理性放…",
+   "title": "发明了硫化橡胶、却负债二十万美元离世：在火炉与法庭之间奔跑的查尔斯·固特异",
+   "short": "在火炉与法庭之间奔跑的查尔…",
+   "hook": "把一项技术做到成立需要孤注一掷的偏执，但要把发明变成可持续的事业，同样需要懂得专利…",
    "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "每瓦 130 美元跌到一毛钱，装机逼近 3 太瓦：光伏工业为何开始发愁「电太多」？",
-   "short": "光伏工业为何开始发愁「电太…",
-   "hook": "一项技术一旦跨越「造得便宜」的门槛，真正的瓶颈就会从工厂转移到基础设施与系统协同。",
+   "title": "从也门摩卡港到年产 1.836 亿袋：全球咖啡产业如何跨过三次浪潮、又在气候前迎头相撞？",
+   "short": "全球咖啡产业如何跨过三次浪…",
+   "hook": "咖啡行业五百年的演变，本质上是不断在「标准化降本」与「风味溢价」之间来回摆动，而如…",
    "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "连拒四次报价、第五次松口：302 亿英镑收购帝国品牌，两大烟草巨头在算什么账？",
-   "short": "302 亿英镑收购帝国品牌…",
-   "hook": "并购案里的「高溢价」永远只是相对过去市场定价的折扣补偿，并不自动等同于资产的长期内…",
+   "title": "2.25 亿欧元全现金买下对手光纤资产：普睿司曼与荷兰 TKH 为何各取所需？",
+   "short": "普睿司曼与荷兰 TKH 为…",
+   "hook": "高景气周期里最聪明的操作，往往不是所有人挤在同一个方向加杠杆，而是买家趁机低倍数收…",
    "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "圣诞夜后的紧急斡旋：57 国一致通过四年轮值方案，欧安组织为何险些在元旦「断档」？",
-   "short": "57 国一致通过四年轮值方…",
-   "hook": "多边机制里的「一揽子妥协」往往不是分歧消失的证明，而是各方都不愿承担彻底停摆代价时…",
+   "title": "深夜空袭哈瓦那港、却未提前通报「八人帮」：美国国会为何拿战争权力与军费迎头拦住白宫？",
+   "short": "美国国会为何拿战争权力与军…",
+   "hook": "这场围绕哈瓦那港空袭的冲突，表面是美古危机，底层其实是 1 月 3 日美国国会变天…",
    "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg/330px-Ahuriri_River_before_sunrise%2C_Canterbury%2C_New_Zealand.jpg",
-   "place": "新西兰阿胡里里河的日出前",
-   "credit": "Michal Klajban · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Ahuriri_River_before_sunrise,_Canterbury,_New_Zealand.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
+   "place": "张家界天子山",
+   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
   },
-  "line": "慢一点也没关系，风会把云吹到该去的地方。",
-  "by": ""
+  "line": "人闲桂花落，夜静春山空。",
+  "by": "王维《鸟鸣涧》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-28.jpg?v=1798411314",
- "teaser": "连拒四次后，这家老牌烟草巨头为何松口？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-29.jpg?v=1798497196",
+ "teaser": "发明硫化橡胶的他，离世时竟背着多少债务？",
+ "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
