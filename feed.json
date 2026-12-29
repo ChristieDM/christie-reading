@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-29T06:33+08:00",
- "date": "2026-12-29",
- "label": "12月29日",
- "dayNo": 93,
- "weekday": "周二",
+ "generated": "2026-12-30T06:38+08:00",
+ "date": "2026-12-30",
+ "label": "12月30日",
+ "dayNo": 94,
+ "weekday": "周三",
  "pigment": {
-  "name": "赭石",
-  "light": "#9E572E",
-  "lightInk": "#854723",
-  "dark": "#D49368"
+  "name": "藤黄",
+  "light": "#C1911F",
+  "lightInk": "#7B5514",
+  "dark": "#E0BA52"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,51 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "发明了硫化橡胶、却负债二十万美元离世：在火炉与法庭之间奔跑的查尔斯·固特异",
-   "short": "在火炉与法庭之间奔跑的查尔…",
-   "hook": "把一项技术做到成立需要孤注一掷的偏执，但要把发明变成可持续的事业，同样需要懂得专利…",
+   "title": "41 岁捧走诺贝尔文学奖、却在战壕里失去独子：站在帝国荣光与良心裂缝间的鲁德亚德·吉卜林",
+   "short": "站在帝国荣光与良心裂缝间的…",
+   "hook": "才华可以让人站上时代的聚光灯，但只有当宏大叙事撞上具体的人命，一个人才能看清自己真…",
    "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从也门摩卡港到年产 1.836 亿袋：全球咖啡产业如何跨过三次浪潮、又在气候前迎头相撞？",
-   "short": "全球咖啡产业如何跨过三次浪…",
-   "hook": "咖啡行业五百年的演变，本质上是不断在「标准化降本」与「风味溢价」之间来回摆动，而如…",
+   "title": "从理发师顺手拔牙到全球直接支出超 3800 亿美元：现代牙科的三百年",
+   "short": "现代牙科的三百年",
+   "hook": "牙科三百年看似是钻头和材料的进化史，底层其实一直在解决两个问题：怎么让人不再怕看牙…",
    "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "2.25 亿欧元全现金买下对手光纤资产：普睿司曼与荷兰 TKH 为何各取所需？",
-   "short": "普睿司曼与荷兰 TKH 为…",
-   "hook": "高景气周期里最聪明的操作，往往不是所有人挤在同一个方向加杠杆，而是买家趁机低倍数收…",
+   "title": "2026 年全球并购总额冲上 5.2 万亿美元：为何四分之三的增量都挤进了超大宗交易？",
+   "short": "为何四分之三的增量都挤进了…",
+   "hook": "当一个行业进入「巨头互吞」的阶段，市场奖励的往往不是花哨的新故事，而是把主业护城河…",
    "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "深夜空袭哈瓦那港、却未提前通报「八人帮」：美国国会为何拿战争权力与军费迎头拦住白宫？",
-   "short": "美国国会为何拿战争权力与军…",
-   "hook": "这场围绕哈瓦那港空袭的冲突，表面是美古危机，底层其实是 1 月 3 日美国国会变天…",
+   "title": "186 席稳过门槛、极右翼却仍未松口是否入阁：西班牙国王提名费霍组阁背后",
+   "short": "西班牙国王提名费霍组阁背后",
+   "hook": "在议会制国家，凑够过半选票只是组阁的起点，真正决定未来四年政策走向的，是结盟协议里…",
    "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/1_tianzishan_wulingyuan_zhangjiajie_2012.jpg/330px-1_tianzishan_wulingyuan_zhangjiajie_2012.jpg",
-   "place": "张家界天子山",
-   "credit": "chensiyuan · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
+   "place": "斯洛文尼亚布莱德湖",
+   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
   },
-  "line": "人闲桂花落，夜静春山空。",
-  "by": "王维《鸟鸣涧》"
+  "line": "今天读不完也不要紧，书页会一直等你。",
+  "by": ""
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-29.jpg?v=1798497196",
- "teaser": "发明硫化橡胶的他，离世时竟背着多少债务？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-30.jpg?v=1798583877",
+ "teaser": "拿了诺奖最年轻纪录的他，为何说父辈撒了谎？",
  "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
