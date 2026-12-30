@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2026-12-30T06:38+08:00",
- "date": "2026-12-30",
- "label": "12月30日",
- "dayNo": 94,
- "weekday": "周三",
+ "generated": "2026-12-31T06:38+08:00",
+ "date": "2026-12-31",
+ "label": "12月31日",
+ "dayNo": 95,
+ "weekday": "周四",
  "pigment": {
-  "name": "藤黄",
-  "light": "#C1911F",
-  "lightInk": "#7B5514",
-  "dark": "#E0BA52"
+  "name": "石绿",
+  "light": "#38715E",
+  "lightInk": "#295B4B",
+  "dark": "#6BB398"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,51 +18,51 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "41 岁捧走诺贝尔文学奖、却在战壕里失去独子：站在帝国荣光与良心裂缝间的鲁德亚德·吉卜林",
-   "short": "站在帝国荣光与良心裂缝间的…",
-   "hook": "才华可以让人站上时代的聚光灯，但只有当宏大叙事撞上具体的人命，一个人才能看清自己真…",
+   "title": "手术之后难以下床，他把颜色改到剪刀上：亨利·马蒂斯",
+   "short": "亨利·马蒂斯",
+   "hook": "工具可以改，标准不必降：他不能再长时间站到画布前，就把颜色改到纸上用剪刀完成，并且…",
    "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "从理发师顺手拔牙到全球直接支出超 3800 亿美元：现代牙科的三百年",
-   "short": "现代牙科的三百年",
-   "hook": "牙科三百年看似是钻头和材料的进化史，底层其实一直在解决两个问题：怎么让人不再怕看牙…",
+   "title": "把下一季的新衣服集中走给行业看：时装周的八十年",
+   "short": "时装周的八十年",
+   "hook": "时装周的关键，是把下一季的样子集中给行业看。",
    "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "2026 年全球并购总额冲上 5.2 万亿美元：为何四分之三的增量都挤进了超大宗交易？",
-   "short": "为何四分之三的增量都挤进了…",
-   "hook": "当一个行业进入「巨头互吞」的阶段，市场奖励的往往不是花哨的新故事，而是把主业护城河…",
+   "title": "以 8.119 亿美元现金出售 49% 股权：Stellantis 退出盈利中的 StarPlus 电池合资公司",
+   "short": "Stellantis 退出…",
+   "hook": "Stellantis 在调整电动车投入的同时出售盈利电池合资公司的股权，Samsu…",
    "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "186 席稳过门槛、极右翼却仍未松口是否入阁：西班牙国王提名费霍组阁背后",
-   "short": "西班牙国王提名费霍组阁背后",
-   "hook": "在议会制国家，凑够过半选票只是组阁的起点，真正决定未来四年政策走向的，是结盟协议里…",
+   "title": "元旦 50% 关税期限将至、仍无签署法令：美加汽车与钢铁贸易何去何从",
+   "short": "美加汽车与钢铁贸易何去何从",
+   "hook": "截至 2026 年 12 月 29—30 日，50% 关税尚未成为签署的法律文件，…",
    "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bled_Island_05.jpg/330px-Bled_Island_05.jpg",
-   "place": "斯洛文尼亚布莱德湖",
-   "credit": "Krzysztof Golik · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Bled_Island_05.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Beech_and_ferns_in_Gullmarsskogen.jpg/330px-Beech_and_ferns_in_Gullmarsskogen.jpg",
+   "place": "瑞典古尔马斯森林的山毛榉与蕨",
+   "credit": "W.carter · CC0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:Beech_and_ferns_in_Gullmarsskogen.jpg"
   },
-  "line": "今天读不完也不要紧，书页会一直等你。",
-  "by": ""
+  "line": "江流天地外，山色有无中。",
+  "by": "王维《汉江临泛》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-30.jpg?v=1798583877",
- "teaser": "拿了诺奖最年轻纪录的他，为何说父辈撒了谎？",
+ "poster": "https://christiedm.github.io/christie-reading/posters/2026-12-31.jpg?v=1798670313",
+ "teaser": "马蒂斯晚年为什么改用剪刀作画？",
  "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
