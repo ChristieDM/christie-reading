@@ -1,15 +1,15 @@
 {
  "v": 1,
- "generated": "2027-01-01T06:34+08:00",
- "date": "2027-01-01",
- "label": "1月1日",
- "dayNo": 96,
- "weekday": "周五",
+ "generated": "2027-01-02T06:34+08:00",
+ "date": "2027-01-02",
+ "label": "1月2日",
+ "dayNo": 97,
+ "weekday": "周六",
  "pigment": {
-  "name": "花青",
-  "light": "#336384",
-  "lightInk": "#26506D",
-  "dark": "#79AACD"
+  "name": "靛蓝",
+  "light": "#364578",
+  "lightInk": "#2E3C6B",
+  "dark": "#8FA0D6"
  },
  "status": "待反馈",
  "statusIcon": "◷",
@@ -18,52 +18,52 @@
    "n": 1,
    "category": "名人传记",
    "icon": "person.fill",
-   "title": "先打完独立战争，再把君主改成共和国：穆斯塔法·凯末尔",
-   "short": "穆斯塔法·凯末尔",
-   "hook": "打赢可以开创新制度；但推进很快的改革，要同时看清它靠什么权力、又把谁排除在外。",
+   "title": "没上过大学的布商，却把微生物世界摊在人类面前：安东尼·范·列文虎克",
+   "short": "安东尼·范·列文虎克",
+   "hook": "把一件日常工具打磨到别人做不到的精度，门外汉也能推开一整门新学科的大门。",
    "image": null
   },
   {
    "n": 2,
    "category": "行业发展史",
    "icon": "clock.arrow.circlepath",
-   "title": "把几个字在当天送到大洋对面：电报的一百八十年",
-   "short": "电报的一百八十年",
-   "hook": "公众电报虽已退场，但它确立的「编码、校验、计费与跨域即时投递」仍是今天全球通信的底…",
+   "title": "从农夫口袋里的留种，到四大巨头手里的基因专利：商业种子业的一百年",
+   "short": "商业种子业的一百年",
+   "hook": "商业种子业百年变迁的主线，是把「农民可自留的自然繁殖物」一步步变成「受生物学与专利…",
    "image": null
   },
   {
    "n": 3,
    "category": "商业分析报道",
    "icon": "chart.bar.fill",
-   "title": "联邦监管机构拿到最高 10% 认股权证：美国 FAA 为何要入股空管 AI 公司 ASI？",
-   "short": "美国 FAA 为何要入股空…",
-   "hook": "政府用公共采购换取承包商期权，能让纳税人分享潜在增值，却也把「裁判兼股东」的利益冲…",
+   "title": "460.58 万辆几乎持平，海外却暴涨 76.5%：比亚迪 2026 成绩单藏着什么转折？",
+   "short": "比亚迪 2026 成绩单藏…",
+   "hook": "总销量看似「零增长」的年份，往往藏着一家公司最剧烈的增长引擎切换——2026 年的…",
    "image": null
   },
   {
    "n": 4,
    "category": "政治文章解读",
    "icon": "building.columns.fill",
-   "title": "元旦 48 小时停火与 700 人换俘并行：俄乌节日休战为何「边谈、边打、边换人」？",
-   "short": "俄乌节日休战为何「边谈、边…",
-   "hook": "48 小时停火与数千人换俘证明对话通道仍在，但在缺乏监督机制与核心妥协前，短暂休战…",
+   "title": "2009 年后出生者终身买不到烟：英国「世代禁烟令」元旦落地，欧洲第一枪怎么打？",
+   "short": "英国「世代禁烟令」元旦落地…",
+   "hook": "英国用「按出生年份划死线」试图让香烟自然退场，但它同时把公共卫生收益、成年人自由边…",
    "image": null
   }
  ],
  "fallback": {
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg/330px-Mount_Shasta%2C_Lake_Siskiyou%2C_SW_view.jpg",
-   "place": "沙斯塔山与锡斯基尤湖",
-   "credit": "Radomianin · CC BY-SA 4.0，Wikimedia Commons",
-   "source": "https://commons.wikimedia.org/wiki/File:Mount_Shasta,_Lake_Siskiyou,_SW_view.jpg"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/330px-2015_Swaledale_from_Kisdon_Hill.jpg",
+   "place": "英格兰约克郡斯韦尔代尔",
+   "credit": "Kreuzschnabel · CC BY-SA 3.0，Wikimedia Commons",
+   "source": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg"
   },
-  "line": "先深呼吸一次，再翻开下一页。",
-  "by": ""
+  "line": "行到水穷处，坐看云起时。",
+  "by": "王维《终南别业》"
  },
- "poster": "https://christiedm.github.io/christie-reading/posters/2027-01-01.jpg?v=1798756462",
- "teaser": "FAA 拿下空管 AI 公司期权，花钱了吗？",
- "teaserPiece": 3,
+ "poster": "https://christiedm.github.io/christie-reading/posters/2027-01-02.jpg?v=1798842880",
+ "teaser": "没上过大学的布商，靠什么看见了细菌？",
+ "teaserPiece": 1,
  "url": "https://cursor.com/canvas/store-ea769699-c270-4037-824c-e75265455922/3198bf0b-6206-465b-80da-0c364d86f00e",
  "streak": {
   "current": 0,
